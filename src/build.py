@@ -189,7 +189,7 @@ def services(p):
     for c in CS["cases"]:
         ex = c["example"]; ps = c["price_source"]
         rows = (f'<p><b>{t(U["example"])}:</b> {ext(ex["url"], t(ex["title"]))}</p>' if ex else "")
-        why = (f'<p><b>{t(PL["calc"])}:</b> {t(c["calc"])}</p>' if c["calc"] else "") + (f'<p>{t(c["price_assumption"])}</p>' if c["price_assumption"] else "") + (f'<p><b>{t(PL["source"])}:</b> ' + ", ".join(ext(x["url"], t(x["title"])) for x in ps) + "</p>" if ps else "")
+        why = (f'<p><b>{t(PL["calc"])}:</b> {t(c["calc"])}</p>' if c["calc"] else "") + (f'<p><b>{t(PL["analogy"])}:</b> {t(c["analogy"]["text"])} ' + ", ".join(ext(x["url"], t(x["title"])) for x in c["analogy"]["links"]) + "</p>" if c.get("analogy") else "") + (f'<p>{t(c["price_assumption"])}</p>' if c["price_assumption"] else "") + (f'<p><b>{t(PL["source"])}:</b> ' + ", ".join(ext(x["url"], t(x["title"])) for x in ps) + "</p>" if ps else "")
         o += f'''<article class="case" id="c{c["id"]}" data-g="{c["group"]}"><div class="ch"><h2>{t(c["title"])}</h2><p class="meta">{t(c["unit"])}</p></div><p class="pr"><b>{t(c["display"])}</b>{f"<span>{t(c['display_uah'])}</span>" if c["display_uah"] else ""}</p><div class="cx">{why}{rows}</div><button type="button" class="addb" data-n="{t(c["title"])}" data-off="{t(U["add"])}" data-on="{t(U["added"])}" aria-pressed="false">{t(U["add"])}</button></article>'''
     return head(p, dict(PAGES)["services"], TXT["services"]) + f'''<div class="wrap"><p class="note">{t(CS["disclaimer"])} {t(PL["uah"])}</p>{filt(p, [(g["id"], g["title"]) for g in CS["groups"]], "cases")}</div>
 <div class="wrap sv"><div class="cases" data-list="cases">{o}</div>
