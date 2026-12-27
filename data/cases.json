@@ -1,0 +1,1939 @@
+{
+ "checked": "2026-12-27",
+ "disclaimer": {
+  "uk": "Ціни показують верхній рівень європейського ринку станом на 27.12.2026, без ПДВ. Це не затверджений прейскурант. Вартість визначає Національний науково-дослідний реставраційний центр України за калькуляцією після огляду предмета, оплата в гривні.",
+  "ru": "Цены показывают верхний уровень европейского рынка на 27.12.2026, без НДС. Это не утверждённый прейскурант. Стоимость определяет Национальный научно-исследовательский реставрационный центр Украины по калькуляции после осмотра предмета, оплата в гривне.",
+  "en": "Prices show the upper level of the European market as of 27 December 2026, excluding VAT. This is not an approved price list. The National Research Restoration Centre of Ukraine sets the cost by estimate after examining the object; payment is in hryvnia."
+ },
+ "price_labels": {
+  "source": {
+   "uk": "Джерело ціни",
+   "ru": "Источник цены",
+   "en": "Price source"
+  },
+  "calc": {
+   "uk": "Як пораховано",
+   "ru": "Как посчитано",
+   "en": "How it is calculated"
+  },
+  "uah": {
+   "uk": "Гривня: євро × 47,9354 за курсом НБУ на 28.12.2026, округлено.",
+   "ru": "Гривна: евро × 47,9354 по курсу НБУ на 28.12.2026, округлено.",
+   "en": "Hryvnia: euro × 47.9354, NBU rate for 28 December 2026, rounded."
+  }
+ },
+ "groups": [
+  {
+   "id": "restoration",
+   "title": {
+    "uk": "Реставрація",
+    "ru": "Реставрация",
+    "en": "Restoration"
+   }
+  },
+  {
+   "id": "expertise",
+   "title": {
+    "uk": "Експертиза і дослідження",
+    "ru": "Экспертиза и исследования",
+    "en": "Expertise and research"
+   }
+  },
+  {
+   "id": "training",
+   "title": {
+    "uk": "Стажування і навчання",
+    "ru": "Стажировка и обучение",
+    "en": "Internships and training"
+   }
+  },
+  {
+   "id": "museums",
+   "title": {
+    "uk": "Допомога музеям і колекціям",
+    "ru": "Помощь музеям и коллекциям",
+    "en": "Support for museums and collections"
+   }
+  },
+  {
+   "id": "partners",
+   "title": {
+    "uk": "Партнерство і події",
+    "ru": "Партнёрство и события",
+    "en": "Partnerships and events"
+   }
+  }
+ ],
+ "cases": [
+  {
+   "id": 1,
+   "group": "training",
+   "title": {
+    "uk": "Усна консультація реставратора",
+    "ru": "Устная консультация реставратора",
+    "en": "Restorer consultation, in person"
+   },
+   "unit": {
+    "uk": "година",
+    "ru": "час",
+    "en": "hour"
+   },
+   "display": {
+    "uk": "до 185 €",
+    "ru": "до 185 €",
+    "en": "up to €185"
+   },
+   "display_uah": {
+    "uk": "≈ 8 900 грн",
+    "ru": "≈ 8 900 грн",
+    "en": "≈ UAH 8,900"
+   },
+   "example": null,
+   "price_source": [
+    {
+     "title": {
+      "uk": "Союз реставраторів Австрії (ÖRV), рекомендовані ставки, 2025",
+      "ru": "Союз реставраторов Австрии (ÖRV), рекомендованные ставки, 2025",
+      "en": "Austrian Association of Conservators (ÖRV), recommended rates, 2025"
+     },
+     "url": "https://www.orv.at/images/download/orv_honorempfehlungen_fassungaug2025.pdf"
+    }
+   ],
+   "calc": {
+    "uk": "Готова ціна з тарифу: верхня ставка за годину.",
+    "ru": "Готовая цена из тарифа: верхняя ставка за час.",
+    "en": "Price taken directly from the tariff: top hourly rate."
+   },
+   "price_assumption": null
+  },
+  {
+   "id": 2,
+   "group": "expertise",
+   "title": {
+    "uk": "Письмовий висновок про стан предмета",
+    "ru": "Письменное заключение о состоянии предмета",
+    "en": "Written condition report"
+   },
+   "unit": {
+    "uk": "документ до 2500 знаків",
+    "ru": "документ до 2500 знаков",
+    "en": "document up to 2,500 characters"
+   },
+   "display": {
+    "uk": "до 500 €",
+    "ru": "до 500 €",
+    "en": "up to €500"
+   },
+   "display_uah": {
+    "uk": "≈ 24 000 грн",
+    "ru": "≈ 24 000 грн",
+    "en": "≈ UAH 24,000"
+   },
+   "example": null,
+   "price_source": [
+    {
+     "title": {
+      "uk": "Університет Генуї, тарифи лабораторії, 2024",
+      "ru": "Университет Генуи, тарифы лаборатории, 2024",
+      "en": "University of Genoa, laboratory tariff, 2024"
+     },
+     "url": "https://diraas.unige.it/sites/diraas.unige.it/files/2025-04/Tariffario.pdf"
+    }
+   ],
+   "calc": {
+    "uk": "Готова ціна з тарифу: діагностичний звіт про один твір.",
+    "ru": "Готовая цена из тарифа: диагностический отчёт по одному произведению.",
+    "en": "Price taken directly from the tariff: diagnostic report on one work."
+   },
+   "price_assumption": null
+  },
+  {
+   "id": 3,
+   "group": "museums",
+   "title": {
+    "uk": "Виїзд реставратора до музею чи колекціонера",
+    "ru": "Выезд реставратора в музей или к коллекционеру",
+    "en": "On-site visit to a museum or collector"
+   },
+   "unit": {
+    "uk": "робочий день, дорога окремо",
+    "ru": "рабочий день, дорога отдельно",
+    "en": "working day, travel extra"
+   },
+   "display": {
+    "uk": "до 1 280 €",
+    "ru": "до 1 280 €",
+    "en": "up to €1,280"
+   },
+   "display_uah": {
+    "uk": "≈ 61 500 грн",
+    "ru": "≈ 61 500 грн",
+    "en": "≈ UAH 61,500"
+   },
+   "example": {
+    "title": {
+     "uk": "Огляд предметів у Покровському історичному музеї",
+     "ru": "Осмотр предметов в Покровском историческом музее",
+     "en": "Examination of items at the Pokrovsk History Museum"
+    },
+    "url": "http://restorer.kiev.ua/?p=8245"
+   },
+   "price_source": [
+    {
+     "title": {
+      "uk": "Бюро експерта Райнера Штюве, Німеччина",
+      "ru": "Бюро эксперта Райнера Штюве, Германия",
+      "en": "Rainer Stüwe, art expert, Germany"
+     },
+     "url": "https://www.kunstexpertisen.de/honorar/"
+    }
+   ],
+   "calc": {
+    "uk": "Готова ціна з тарифу: робочий день експерта, 8 год × 160 €.",
+    "ru": "Готовая цена из тарифа: рабочий день эксперта, 8 ч × 160 €.",
+    "en": "Price taken directly from the tariff: expert’s working day, 8 h × €160."
+   },
+   "price_assumption": null
+  },
+  {
+   "id": 4,
+   "group": "expertise",
+   "title": {
+    "uk": "Експертні висновки на серію з 50 однотипних предметів",
+    "ru": "Экспертные заключения на серию из 50 однотипных предметов",
+    "en": "Expert opinions on a series of 50 similar items"
+   },
+   "unit": {
+    "uk": "серія",
+    "ru": "серия",
+    "en": "series"
+   },
+   "display": {
+    "uk": "до 5 400 €",
+    "ru": "до 5 400 €",
+    "en": "up to €5,400"
+   },
+   "display_uah": {
+    "uk": "≈ 259 000 грн",
+    "ru": "≈ 259 000 грн",
+    "en": "≈ UAH 259,000"
+   },
+   "example": null,
+   "price_source": [
+    {
+     "title": {
+      "uk": "Університет Генуї, тарифи лабораторії, 2024",
+      "ru": "Университет Генуи, тарифы лаборатории, 2024",
+      "en": "University of Genoa, laboratory tariff, 2024"
+     },
+     "url": "https://diraas.unige.it/sites/diraas.unige.it/files/2025-04/Tariffario.pdf"
+    },
+    {
+     "title": {
+      "uk": "Бюро експерта Райнера Штюве, Німеччина",
+      "ru": "Бюро эксперта Райнера Штюве, Германия",
+      "en": "Rainer Stüwe, art expert, Germany"
+     },
+     "url": "https://www.kunstexpertisen.de/honorar/"
+    }
+   ],
+   "calc": {
+    "uk": "Перший висновок 500 € (Генуя) + 49 попередніх висновків за фото × 100 € (Штюве) = 5 400 €",
+    "ru": "Первое заключение 500 € (Генуя) + 49 предварительных заключений по фото × 100 € (Штюве) = 5 400 €",
+    "en": "First report €500 (Genoa) + 49 preliminary opinions from photos × €100 (Stüwe) = €5,400"
+   },
+   "price_assumption": null
+  },
+  {
+   "id": 5,
+   "group": "expertise",
+   "title": {
+    "uk": "Державна експертиза предмета для вивезення за кордон",
+    "ru": "Государственная экспертиза предмета для вывоза за границу",
+    "en": "State expertise of an item for export"
+   },
+   "unit": {
+    "uk": "предмет",
+    "ru": "предмет",
+    "en": "item"
+   },
+   "display": {
+    "uk": "до 450 €",
+    "ru": "до 450 €",
+    "en": "up to €450"
+   },
+   "display_uah": {
+    "uk": "≈ 21 600 грн",
+    "ru": "≈ 21 600 грн",
+    "en": "≈ UAH 21,600"
+   },
+   "example": null,
+   "price_source": [
+    {
+     "title": {
+      "uk": "Бюро експерта Райнера Штюве, Німеччина",
+      "ru": "Бюро эксперта Райнера Штюве, Германия",
+      "en": "Rainer Stüwe, art expert, Germany"
+     },
+     "url": "https://www.kunstexpertisen.de/honorar/"
+    }
+   ],
+   "calc": {
+    "uk": "Готова ціна з тарифу: базова плата за експертний висновок. Прямого європейського аналога державної експертизи не знайдено.",
+    "ru": "Готовая цена из тарифа: базовая плата за экспертное заключение. Прямого европейского аналога государственной экспертизы не найдено.",
+    "en": "Price taken directly from the tariff: basic fee for an expert opinion. No direct European equivalent of the state examination was found."
+   },
+   "price_assumption": null
+  },
+  {
+   "id": 6,
+   "group": "expertise",
+   "title": {
+    "uk": "Мистецтвознавче дослідження та атрибуція",
+    "ru": "Искусствоведческое исследование и атрибуция",
+    "en": "Art-historical research and attribution"
+   },
+   "unit": {
+    "uk": "предмет",
+    "ru": "предмет",
+    "en": "item"
+   },
+   "display": {
+    "uk": "до 3 075 €",
+    "ru": "до 3 075 €",
+    "en": "up to €3,075"
+   },
+   "display_uah": {
+    "uk": "≈ 147 500 грн",
+    "ru": "≈ 147 500 грн",
+    "en": "≈ UAH 147,500"
+   },
+   "example": {
+    "title": {
+     "uk": "Картина «Товій та Ангел», копія з Тіціана: філія припустила авторство Алессандро Варотарі",
+     "ru": "Картина «Товий и Ангел», копия с Тициана: филиал предположил авторство Алессандро Варотари",
+     "en": "“Tobias and the Angel”, a copy after Titian: the branch proposed Alessandro Varotari as the author"
+    },
+    "url": "http://restorer.kiev.ua/?p=19249"
+   },
+   "price_source": [
+    {
+     "title": {
+      "uk": "Бюро експерта Райнера Штюве, Німеччина",
+      "ru": "Бюро эксперта Райнера Штюве, Германия",
+      "en": "Rainer Stüwe, art expert, Germany"
+     },
+     "url": "https://www.kunstexpertisen.de/honorar/"
+    }
+   ],
+   "calc": {
+    "uk": "450 € + 3,5 % від вартості предмета. Приклад для предмета за 75 000 €: 450 + 2 625 = 3 075 €",
+    "ru": "450 € + 3,5 % от стоимости предмета. Пример для предмета за 75 000 €: 450 + 2 625 = 3 075 €",
+    "en": "€450 + 3.5% of the item’s value. Example for an item worth €75,000: 450 + 2,625 = €3,075"
+   },
+   "price_assumption": null
+  },
+  {
+   "id": 7,
+   "group": "expertise",
+   "title": {
+    "uk": "Технологічне дослідження фарб",
+    "ru": "Технологическое исследование красок",
+    "en": "Paint and pigment analysis"
+   },
+   "unit": {
+    "uk": "аналіз",
+    "ru": "анализ",
+    "en": "analysis"
+   },
+   "display": {
+    "uk": "до 2 500 €",
+    "ru": "до 2 500 €",
+    "en": "up to €2,500"
+   },
+   "display_uah": {
+    "uk": "≈ 120 000 грн",
+    "ru": "≈ 120 000 грн",
+    "en": "≈ UAH 120,000"
+   },
+   "example": {
+    "title": {
+     "uk": "Дослідження понад 80 картин Айвазовського, відділ у Києві",
+     "ru": "Исследование более 80 картин Айвазовского, отдел в Киеве",
+     "en": "Study of more than 80 paintings by Aivazovsky, Kyiv department"
+    },
+    "url": "http://restorer.kiev.ua/?page_id=40"
+   },
+   "price_source": [
+    {
+     "title": {
+      "uk": "Університет Генуї, тарифи лабораторії, 2024",
+      "ru": "Университет Генуи, тарифы лаборатории, 2024",
+      "en": "University of Genoa, laboratory tariff, 2024"
+     },
+     "url": "https://diraas.unige.it/sites/diraas.unige.it/files/2025-04/Tariffario.pdf"
+    }
+   ],
+   "calc": {
+    "uk": "Готова ціна з тарифу: розширений комплекс аналізів зі звітом.",
+    "ru": "Готовая цена из тарифа: расширенный комплекс анализов с отчётом.",
+    "en": "Price taken directly from the tariff: extended set of analyses with a report."
+   },
+   "price_assumption": null
+  },
+  {
+   "id": 8,
+   "group": "restoration",
+   "title": {
+    "uk": "Реставрація олійної картини",
+    "ru": "Реставрация масляной картины",
+    "en": "Oil painting restoration"
+   },
+   "unit": {
+    "uk": "картина",
+    "ru": "картина",
+    "en": "painting"
+   },
+   "display": {
+    "uk": "до 9 250 €",
+    "ru": "до 9 250 €",
+    "en": "up to €9,250"
+   },
+   "display_uah": {
+    "uk": "≈ 443 500 грн",
+    "ru": "≈ 443 500 грн",
+    "en": "≈ UAH 443,500"
+   },
+   "example": {
+    "title": {
+     "uk": "Портрет поета Залізняка 1924 року",
+     "ru": "Портрет поэта Зализняка 1924 года",
+     "en": "Portrait of the poet Zalizniak, 1924"
+    },
+    "url": "http://restorer.kiev.ua/?p=17750"
+   },
+   "price_source": [
+    {
+     "title": {
+      "uk": "Союз реставраторів Австрії (ÖRV), рекомендовані ставки, 2025",
+      "ru": "Союз реставраторов Австрии (ÖRV), рекомендованные ставки, 2025",
+      "en": "Austrian Association of Conservators (ÖRV), recommended rates, 2025"
+     },
+     "url": "https://www.orv.at/images/download/orv_honorempfehlungen_fassungaug2025.pdf"
+    },
+    {
+     "title": {
+      "uk": "Майстерня Lancelot Sheldrick, Велика Британія",
+      "ru": "Мастерская Lancelot Sheldrick, Великобритания",
+      "en": "Lancelot Sheldrick studio, UK"
+     },
+     "url": "https://www.lancelotsheldrick.co.uk/pricing/"
+    }
+   ],
+   "calc": {
+    "uk": "Години за верхньою межею британської майстерні: чищення 3, зняття лаку 7, втрати 10, рама 30. 50 год × 185 € = 9 250 €",
+    "ru": "Часы по верхней границе британской мастерской: чистка 3, снятие лака 7, утраты 10, рама 30. 50 ч × 185 € = 9 250 €",
+    "en": "Upper hours from the UK studio: cleaning 3, varnish removal 7, losses 10, frame 30. 50 h × €185 = €9,250"
+   },
+   "price_assumption": null
+  },
+  {
+   "id": 9,
+   "group": "restoration",
+   "title": {
+    "uk": "Реставрація ікони на дереві",
+    "ru": "Реставрация иконы на дереве",
+    "en": "Restoration of an icon on wood"
+   },
+   "unit": {
+    "uk": "ікона",
+    "ru": "икона",
+    "en": "icon"
+   },
+   "display": {
+    "uk": "до 3 700 €",
+    "ru": "до 3 700 €",
+    "en": "up to €3,700"
+   },
+   "display_uah": {
+    "uk": "≈ 177 500 грн",
+    "ru": "≈ 177 500 грн",
+    "en": "≈ UAH 177,500"
+   },
+   "example": {
+    "title": {
+     "uk": "Ікона «Святий Миколай» першої половини XVIII ст., Полтавський художній музей",
+     "ru": "Икона «Святой Николай» первой половины XVIII в., Полтавский художественный музей",
+     "en": "Icon of Saint Nicholas, first half of the 18th century, Poltava Art Museum"
+    },
+    "url": "http://restorer.kiev.ua/?page_id=256"
+   },
+   "price_source": [
+    {
+     "title": {
+      "uk": "Союз реставраторів Австрії (ÖRV), рекомендовані ставки, 2025",
+      "ru": "Союз реставраторов Австрии (ÖRV), рекомендованные ставки, 2025",
+      "en": "Austrian Association of Conservators (ÖRV), recommended rates, 2025"
+     },
+     "url": "https://www.orv.at/images/download/orv_honorempfehlungen_fassungaug2025.pdf"
+    }
+   ],
+   "calc": {
+    "uk": "20 год × 185 € = 3 700 €",
+    "ru": "20 ч × 185 € = 3 700 €",
+    "en": "20 h × €185 = €3,700"
+   },
+   "price_assumption": {
+    "uk": "Кількість годин є припущенням, її уточнить реставратор.",
+    "ru": "Количество часов предположено, его уточнит реставратор.",
+    "en": "The number of hours is an assumption; a restorer will confirm it."
+   }
+  },
+  {
+   "id": 10,
+   "group": "restoration",
+   "title": {
+    "uk": "Реставрація порцелянової статуетки чи вази",
+    "ru": "Реставрация фарфоровой статуэтки или вазы",
+    "en": "Porcelain figurine or vase restoration"
+   },
+   "unit": {
+    "uk": "виріб",
+    "ru": "изделие",
+    "en": "item"
+   },
+   "display": {
+    "uk": "до 1 020 €",
+    "ru": "до 1 020 €",
+    "en": "up to €1,020"
+   },
+   "display_uah": {
+    "uk": "≈ 49 000 грн",
+    "ru": "≈ 49 000 грн",
+    "en": "≈ UAH 49,000"
+   },
+   "example": {
+    "title": {
+     "uk": "Ваза Севрської мануфактури, зібрана з 54 фрагментів",
+     "ru": "Ваза Севрской мануфактуры, собранная из 54 фрагментов",
+     "en": "Sèvres vase reassembled from 54 fragments"
+    },
+    "url": "http://restorer.kiev.ua/?page_id=256"
+   },
+   "price_source": [
+    {
+     "title": {
+      "uk": "Союз реставраторів Австрії (ÖRV), рекомендовані ставки, 2025",
+      "ru": "Союз реставраторов Австрии (ÖRV), рекомендованные ставки, 2025",
+      "en": "Austrian Association of Conservators (ÖRV), recommended rates, 2025"
+     },
+     "url": "https://www.orv.at/images/download/orv_honorempfehlungen_fassungaug2025.pdf"
+    },
+    {
+     "title": {
+      "uk": "Майстерня REST ateliér, Чехія",
+      "ru": "Мастерская REST ateliér, Чехия",
+      "en": "REST ateliér, Czech Republic"
+     },
+     "url": "https://restatelier.cz/de/ablauf-und-preise"
+    }
+   ],
+   "calc": {
+    "uk": "Чеська майстерня взяла 5 500 крон за ставки 1 000 крон на годину, тобто 5,5 год. 5,5 год × 185 € ≈ 1 020 €",
+    "ru": "Чешская мастерская взяла 5 500 крон при ставке 1 000 крон в час, то есть 5,5 ч. 5,5 ч × 185 € ≈ 1 020 €",
+    "en": "The Czech studio charged CZK 5,500 at CZK 1,000 per hour, i.e. 5.5 h. 5.5 h × €185 ≈ €1,020"
+   },
+   "price_assumption": null
+  },
+  {
+   "id": 11,
+   "group": "restoration",
+   "title": {
+    "uk": "Реставрація старовинної книги",
+    "ru": "Реставрация старинной книги",
+    "en": "Antique book restoration"
+   },
+   "unit": {
+    "uk": "книга",
+    "ru": "книга",
+    "en": "book"
+   },
+   "display": {
+    "uk": "до 1 850 €",
+    "ru": "до 1 850 €",
+    "en": "up to €1,850"
+   },
+   "display_uah": {
+    "uk": "≈ 88 500 грн",
+    "ru": "≈ 88 500 грн",
+    "en": "≈ UAH 88,500"
+   },
+   "example": {
+    "title": {
+     "uk": "Лаврське Євангеліє 1707 року",
+     "ru": "Лаврское Евангелие 1707 года",
+     "en": "Lavra Gospel of 1707"
+    },
+    "url": "http://restorer.kiev.ua/?p=17618"
+   },
+   "price_source": [
+    {
+     "title": {
+      "uk": "Союз реставраторів Австрії (ÖRV), рекомендовані ставки, 2025",
+      "ru": "Союз реставраторов Австрии (ÖRV), рекомендованные ставки, 2025",
+      "en": "Austrian Association of Conservators (ÖRV), recommended rates, 2025"
+     },
+     "url": "https://www.orv.at/images/download/orv_honorempfehlungen_fassungaug2025.pdf"
+    }
+   ],
+   "calc": {
+    "uk": "10 год × 185 € = 1 850 €",
+    "ru": "10 ч × 185 € = 1 850 €",
+    "en": "10 h × €185 = €1,850"
+   },
+   "price_assumption": {
+    "uk": "Кількість годин є припущенням, її уточнить реставратор.",
+    "ru": "Количество часов предположено, его уточнит реставратор.",
+    "en": "The number of hours is an assumption; a restorer will confirm it."
+   }
+  },
+  {
+   "id": 12,
+   "group": "restoration",
+   "title": {
+    "uk": "Реставрація листа, гравюри чи документа",
+    "ru": "Реставрация письма, гравюры или документа",
+    "en": "Letter, print or document restoration"
+   },
+   "unit": {
+    "uk": "аркуш",
+    "ru": "лист",
+    "en": "sheet"
+   },
+   "display": {
+    "uk": "до 740 €",
+    "ru": "до 740 €",
+    "en": "up to €740"
+   },
+   "display_uah": {
+    "uk": "≈ 35 500 грн",
+    "ru": "≈ 35 500 грн",
+    "en": "≈ UAH 35,500"
+   },
+   "example": {
+    "title": {
+     "uk": "Лист Івана Тургенєва 1877 року",
+     "ru": "Письмо Ивана Тургенева 1877 года",
+     "en": "Letter by Ivan Turgenev, 1877"
+    },
+    "url": "http://restorer.kiev.ua/?page_id=256"
+   },
+   "price_source": [
+    {
+     "title": {
+      "uk": "Союз реставраторів Австрії (ÖRV), рекомендовані ставки, 2025",
+      "ru": "Союз реставраторов Австрии (ÖRV), рекомендованные ставки, 2025",
+      "en": "Austrian Association of Conservators (ÖRV), recommended rates, 2025"
+     },
+     "url": "https://www.orv.at/images/download/orv_honorempfehlungen_fassungaug2025.pdf"
+    }
+   ],
+   "calc": {
+    "uk": "4 год × 185 € = 740 €",
+    "ru": "4 ч × 185 € = 740 €",
+    "en": "4 h × €185 = €740"
+   },
+   "price_assumption": {
+    "uk": "Кількість годин є припущенням, її уточнить реставратор.",
+    "ru": "Количество часов предположено, его уточнит реставратор.",
+    "en": "The number of hours is an assumption; a restorer will confirm it."
+   }
+  },
+  {
+   "id": 13,
+   "group": "restoration",
+   "title": {
+    "uk": "Реставрація музейного предмета з металу",
+    "ru": "Реставрация музейного предмета из металла",
+    "en": "Metal artefact restoration"
+   },
+   "unit": {
+    "uk": "предмет",
+    "ru": "предмет",
+    "en": "item"
+   },
+   "display": {
+    "uk": "до 3 700 €",
+    "ru": "до 3 700 €",
+    "en": "up to €3,700"
+   },
+   "display_uah": {
+    "uk": "≈ 177 500 грн",
+    "ru": "≈ 177 500 грн",
+    "en": "≈ UAH 177,500"
+   },
+   "example": {
+    "title": {
+     "uk": "Металеві канделябри й курильниці XIX ст., Харківський художній музей",
+     "ru": "Металлические канделябры и курильницы XIX в., Харьковский художественный музей",
+     "en": "19th-century metal candelabra and incense burners, Kharkiv Art Museum"
+    },
+    "url": "http://restorer.kiev.ua/?page_id=256"
+   },
+   "price_source": [
+    {
+     "title": {
+      "uk": "Союз реставраторів Австрії (ÖRV), рекомендовані ставки, 2025",
+      "ru": "Союз реставраторов Австрии (ÖRV), рекомендованные ставки, 2025",
+      "en": "Austrian Association of Conservators (ÖRV), recommended rates, 2025"
+     },
+     "url": "https://www.orv.at/images/download/orv_honorempfehlungen_fassungaug2025.pdf"
+    }
+   ],
+   "calc": {
+    "uk": "20 год × 185 € = 3 700 €",
+    "ru": "20 ч × 185 € = 3 700 €",
+    "en": "20 h × €185 = €3,700"
+   },
+   "price_assumption": {
+    "uk": "Кількість годин є припущенням, її уточнить реставратор.",
+    "ru": "Количество часов предположено, его уточнит реставратор.",
+    "en": "The number of hours is an assumption; a restorer will confirm it."
+   }
+  },
+  {
+   "id": 14,
+   "group": "restoration",
+   "title": {
+    "uk": "Реставрація рушника, вишиванки, прапора",
+    "ru": "Реставрация рушника, вышиванки, знамени",
+    "en": "Embroidered textile or banner restoration"
+   },
+   "unit": {
+    "uk": "предмет",
+    "ru": "предмет",
+    "en": "item"
+   },
+   "display": {
+    "uk": "до 3 700 €",
+    "ru": "до 3 700 €",
+    "en": "up to €3,700"
+   },
+   "display_uah": {
+    "uk": "≈ 177 500 грн",
+    "ru": "≈ 177 500 грн",
+    "en": "≈ UAH 177,500"
+   },
+   "example": {
+    "title": {
+     "uk": "Жилет і берет Іллі Рєпіна",
+     "ru": "Жилет и берет Ильи Репина",
+     "en": "Waistcoat and beret of Ilya Repin"
+    },
+    "url": "http://restorer.kiev.ua/?page_id=256"
+   },
+   "price_source": [
+    {
+     "title": {
+      "uk": "Союз реставраторів Австрії (ÖRV), рекомендовані ставки, 2025",
+      "ru": "Союз реставраторов Австрии (ÖRV), рекомендованные ставки, 2025",
+      "en": "Austrian Association of Conservators (ÖRV), recommended rates, 2025"
+     },
+     "url": "https://www.orv.at/images/download/orv_honorempfehlungen_fassungaug2025.pdf"
+    }
+   ],
+   "calc": {
+    "uk": "20 год × 185 € = 3 700 €",
+    "ru": "20 ч × 185 € = 3 700 €",
+    "en": "20 h × €185 = €3,700"
+   },
+   "price_assumption": {
+    "uk": "Кількість годин є припущенням, її уточнить реставратор.",
+    "ru": "Количество часов предположено, его уточнит реставратор.",
+    "en": "The number of hours is an assumption; a restorer will confirm it."
+   }
+  },
+  {
+   "id": 15,
+   "group": "restoration",
+   "title": {
+    "uk": "Реставрація старовинних меблів",
+    "ru": "Реставрация старинной мебели",
+    "en": "Antique furniture restoration"
+   },
+   "unit": {
+    "uk": "предмет",
+    "ru": "предмет",
+    "en": "item"
+   },
+   "display": {
+    "uk": "до 2 800 €",
+    "ru": "до 2 800 €",
+    "en": "up to €2,800"
+   },
+   "display_uah": {
+    "uk": "≈ 134 000 грн",
+    "ru": "≈ 134 000 грн",
+    "en": "≈ UAH 134,000"
+   },
+   "example": {
+    "title": {
+     "uk": "Різьблене крісло «Дуга, сокири і рукавиці», 1870-ті",
+     "ru": "Резное кресло «Дуга, топоры и рукавицы», 1870-е",
+     "en": "Carved armchair “Arc, Axes and Mittens”, 1870s"
+    },
+    "url": "http://restorer.kiev.ua/?page_id=256"
+   },
+   "price_source": [
+    {
+     "title": {
+      "uk": "Майстерня Alois Hummel, Німеччина",
+      "ru": "Мастерская Alois Hummel, Германия",
+      "en": "Alois Hummel workshop, Germany"
+     },
+     "url": "https://biedermeier.com/pages/restauration"
+    }
+   ],
+   "calc": {
+    "uk": "Готова ціна з тарифу: повна реставрація дводверної шафи.",
+    "ru": "Готовая цена из тарифа: полная реставрация двухдверного шкафа.",
+    "en": "Price taken directly from the tariff: full restoration of a two-door wardrobe."
+   },
+   "price_assumption": null
+  },
+  {
+   "id": 16,
+   "group": "expertise",
+   "title": {
+    "uk": "Тривимірна цифрова копія предмета",
+    "ru": "Трёхмерная цифровая копия предмета",
+    "en": "3D digital copy of an object"
+   },
+   "unit": {
+    "uk": "предмет",
+    "ru": "предмет",
+    "en": "item"
+   },
+   "display": {
+    "uk": "до 1 000 €",
+    "ru": "до 1 000 €",
+    "en": "up to €1,000"
+   },
+   "display_uah": {
+    "uk": "≈ 48 000 грн",
+    "ru": "≈ 48 000 грн",
+    "en": "≈ UAH 48,000"
+   },
+   "example": null,
+   "price_source": [
+    {
+     "title": {
+      "uk": "Університет Генуї, тарифи лабораторії, 2024",
+      "ru": "Университет Генуи, тарифы лаборатории, 2024",
+      "en": "University of Genoa, laboratory tariff, 2024"
+     },
+     "url": "https://diraas.unige.it/sites/diraas.unige.it/files/2025-04/Tariffario.pdf"
+    }
+   ],
+   "calc": {
+    "uk": "Готова ціна з тарифу: структурна фотомодель.",
+    "ru": "Готовая цена из тарифа: структурная фотомодель.",
+    "en": "Price taken directly from the tariff: structural photogrammetric model."
+   },
+   "price_assumption": null
+  },
+  {
+   "id": 17,
+   "group": "training",
+   "title": {
+    "uk": "Стажування реставратора чи зберігача",
+    "ru": "Стажировка реставратора или хранителя",
+    "en": "Internship for restorers and curators"
+   },
+   "unit": {
+    "uk": "день з особи",
+    "ru": "день с человека",
+    "en": "person per day"
+   },
+   "display": {
+    "uk": "до 277 €",
+    "ru": "до 277 €",
+    "en": "up to €277"
+   },
+   "display_uah": {
+    "uk": "≈ 13 300 грн",
+    "ru": "≈ 13 300 грн",
+    "en": "≈ UAH 13,300"
+   },
+   "example": {
+    "title": {
+     "uk": "Стажування музейних фахівців на базі Центру",
+     "ru": "Стажировки музейных специалистов на базе Центра",
+     "en": "Internships for museum professionals at the Centre"
+    },
+    "url": "http://restorer.kiev.ua/?cat=24"
+   },
+   "price_source": [
+    {
+     "title": {
+      "uk": "Школа Messors, Італія, курс 2027",
+      "ru": "Школа Messors, Италия, курс 2027",
+      "en": "Messors, Italy, 2027 course"
+     },
+     "url": "https://messors.com/art-restoration-conservation-course-in-italy/"
+    }
+   ],
+   "calc": {
+    "uk": "4 150 € за курс ÷ 15 днів ≈ 277 € на день. У курс входить проживання",
+    "ru": "4 150 € за курс ÷ 15 дней ≈ 277 € в день. В курс входит проживание",
+    "en": "€4,150 per course ÷ 15 days ≈ €277 a day. The course includes accommodation"
+   },
+   "price_assumption": null
+  },
+  {
+   "id": 18,
+   "group": "training",
+   "title": {
+    "uk": "Майстер-клас у майстерні для групи з 10 осіб",
+    "ru": "Мастер-класс в мастерской для группы из 10 человек",
+    "en": "Studio workshop for a group of 10"
+   },
+   "unit": {
+    "uk": "група",
+    "ru": "группа",
+    "en": "group"
+   },
+   "display": {
+    "uk": "до 1 200 €",
+    "ru": "до 1 200 €",
+    "en": "up to €1,200"
+   },
+   "display_uah": {
+    "uk": "≈ 57 500 грн",
+    "ru": "≈ 57 500 грн",
+    "en": "≈ UAH 57,500"
+   },
+   "example": null,
+   "price_source": [
+    {
+     "title": {
+      "uk": "monatelier, Франція, 2026",
+      "ru": "monatelier, Франция, 2026",
+      "en": "monatelier, France, 2026"
+     },
+     "url": "https://monatelier.app/blog/team-building-atelier-creatif-entreprise"
+    }
+   ],
+   "calc": {
+    "uk": "10 осіб × 120 € = 1 200 €",
+    "ru": "10 человек × 120 € = 1 200 €",
+    "en": "10 people × €120 = €1,200"
+   },
+   "price_assumption": null
+  },
+  {
+   "id": 19,
+   "group": "partners",
+   "title": {
+    "uk": "Зйомка в майстерні: фільм, реклама, сюжет",
+    "ru": "Съёмка в мастерской: фильм, реклама, сюжет",
+    "en": "Filming in the studio"
+   },
+   "unit": {
+    "uk": "знімальний день, реклама",
+    "ru": "съёмочный день, реклама",
+    "en": "shooting day, advertising"
+   },
+   "display": {
+    "uk": "до 20 000 €",
+    "ru": "до 20 000 €",
+    "en": "up to €20,000"
+   },
+   "display_uah": {
+    "uk": "≈ 958 500 грн",
+    "ru": "≈ 958 500 грн",
+    "en": "≈ UAH 958,500"
+   },
+   "example": {
+    "title": {
+     "uk": "Сюжет про роботу філії в Кременчуцькому музеї",
+     "ru": "Сюжет о работе филиала в Кременчугском музее",
+     "en": "Video report on the branch’s work at the Kremenchuk museum"
+    },
+    "url": "http://restorer.kiev.ua/?p=8955"
+   },
+   "price_source": [
+    {
+     "title": {
+      "uk": "Лувр, тариф на зйомку",
+      "ru": "Лувр, тариф на съёмку",
+      "en": "Louvre, filming tariff"
+     },
+     "url": "https://api-www.louvre.fr/sites/default/files/2025-10/Grille%20tarifaire%20tournages.pdf"
+    }
+   ],
+   "calc": {
+    "uk": "Готова ціна з тарифу: рекламна зйомка всередині музею для всіх медіа, один день.",
+    "ru": "Готовая цена из тарифа: рекламная съёмка внутри музея для всех медиа, один день.",
+    "en": "Price taken directly from the tariff: advertising shoot inside the museum for all media, one day."
+   },
+   "price_assumption": null
+  },
+  {
+   "id": 20,
+   "group": "partners",
+   "title": {
+    "uk": "Меценат однієї реставрації: бренд допомагає врятувати пам'ятку",
+    "ru": "Меценат одной реставрации: бренд помогает спасти памятник",
+    "en": "Patron of one restoration: a brand saves a heritage item"
+   },
+   "unit": {
+    "uk": "благодійний внесок за кошторисом",
+    "ru": "благотворительный взнос по смете",
+    "en": "charitable donation by estimate"
+   },
+   "display": {
+    "uk": "за кошторисом",
+    "ru": "по смете",
+    "en": "by estimate"
+   },
+   "display_uah": null,
+   "example": {
+    "title": {
+     "uk": "Реставраційний стіл від приватного донора, 2024",
+     "ru": "Реставрационный стол от частного донора, 2024",
+     "en": "Restoration table from a private donor, 2024"
+    },
+    "url": "http://restorer.kiev.ua/?p=19099"
+   },
+   "price_source": [],
+   "calc": {
+    "uk": "Чужого тарифу немає: суму внеску визначає кошторис реставрації",
+    "ru": "Чужого тарифа нет: сумму взноса определяет смета реставрации",
+    "en": "No outside tariff: the restoration estimate sets the amount"
+   },
+   "price_assumption": null
+  },
+  {
+   "id": 21,
+   "group": "expertise",
+   "title": {
+    "uk": "Інфрачервона зйомка картини: прихований малюнок і підписи",
+    "ru": "Инфракрасная съёмка картины: скрытый рисунок и подписи",
+    "en": "Infrared imaging of a painting: hidden drawing and signatures"
+   },
+   "unit": {
+    "uk": "картина",
+    "ru": "картина",
+    "en": "painting"
+   },
+   "display": {
+    "uk": "до 900 €",
+    "ru": "до 900 €",
+    "en": "up to €900"
+   },
+   "display_uah": {
+    "uk": "≈ 43 100 грн",
+    "ru": "≈ 43 100 грн",
+    "en": "≈ UAH 43,100"
+   },
+   "example": {
+    "title": {
+     "uk": "Вивчення картин в інфрачервоному світлі, відділ у Києві",
+     "ru": "Изучение картин в инфракрасном свете, отдел в Киеве",
+     "en": "Infrared study of paintings, Kyiv department"
+    },
+    "url": "http://restorer.kiev.ua/?page_id=40"
+   },
+   "price_source": [
+    {
+     "title": {
+      "uk": "Університет Генуї, тарифи лабораторії, 2024",
+      "ru": "Университет Генуи, тарифы лаборатории, 2024",
+      "en": "University of Genoa, laboratory tariff, 2024"
+     },
+     "url": "https://diraas.unige.it/sites/diraas.unige.it/files/2025-04/Tariffario.pdf"
+    }
+   ],
+   "calc": {
+    "uk": "Готова ціна з тарифу: інфрачервона зйомка 1700 нм, три частини.",
+    "ru": "Готовая цена из тарифа: инфракрасная съёмка 1700 нм, три части.",
+    "en": "Price taken directly from the tariff: infrared imaging at 1700 nm, three segments."
+   },
+   "price_assumption": null
+  },
+  {
+   "id": 22,
+   "group": "expertise",
+   "title": {
+    "uk": "Ультрафіолетова зйомка: сліди старих реставрацій",
+    "ru": "Ультрафиолетовая съёмка: следы старых реставраций",
+    "en": "Ultraviolet imaging: traces of earlier restoration"
+   },
+   "unit": {
+    "uk": "картина",
+    "ru": "картина",
+    "en": "painting"
+   },
+   "display": {
+    "uk": "до 400 €",
+    "ru": "до 400 €",
+    "en": "up to €400"
+   },
+   "display_uah": {
+    "uk": "≈ 19 200 грн",
+    "ru": "≈ 19 200 грн",
+    "en": "≈ UAH 19,200"
+   },
+   "example": {
+    "title": {
+     "uk": "Дослідження живопису в ультрафіолеті, відділ у Києві",
+     "ru": "Исследование живописи в ультрафиолете, отдел в Киеве",
+     "en": "Ultraviolet study of paintings, Kyiv department"
+    },
+    "url": "http://restorer.kiev.ua/?page_id=40"
+   },
+   "price_source": [
+    {
+     "title": {
+      "uk": "Університет Генуї, тарифи лабораторії, 2024",
+      "ru": "Университет Генуи, тарифы лаборатории, 2024",
+      "en": "University of Genoa, laboratory tariff, 2024"
+     },
+     "url": "https://diraas.unige.it/sites/diraas.unige.it/files/2025-04/Tariffario.pdf"
+    }
+   ],
+   "calc": {
+    "uk": "Готова ціна з тарифу: ультрафіолетова флуоресценція, три частини.",
+    "ru": "Готовая цена из тарифа: ультрафиолетовая флуоресценция, три части.",
+    "en": "Price taken directly from the tariff: ultraviolet fluorescence, three segments."
+   },
+   "price_assumption": null
+  },
+  {
+   "id": 23,
+   "group": "expertise",
+   "title": {
+    "uk": "Рентгенівське дослідження картини або предмета",
+    "ru": "Рентгеновское исследование картины или предмета",
+    "en": "X-ray examination of a painting or object"
+   },
+   "unit": {
+    "uk": "предмет",
+    "ru": "предмет",
+    "en": "item"
+   },
+   "display": {
+    "uk": "за кошторисом",
+    "ru": "по смете",
+    "en": "by estimate"
+   },
+   "display_uah": null,
+   "example": {
+    "title": {
+     "uk": "Рентген стародавнього меча, повернутого в Україну з Естонії",
+     "ru": "Рентген старинного меча, возвращённого в Украину из Эстонии",
+     "en": "X-ray of an ancient sword returned to Ukraine from Estonia"
+    },
+    "url": "http://restorer.kiev.ua/?cat=23"
+   },
+   "price_source": [],
+   "calc": {
+    "uk": "Відкритої європейської ціни не знайдено, тому за кошторисом",
+    "ru": "Открытой европейской цены не найдено, поэтому по смете",
+    "en": "No published European price was found, so by estimate"
+   },
+   "price_assumption": null
+  },
+  {
+   "id": 24,
+   "group": "expertise",
+   "title": {
+    "uk": "Фотопаспорт предмета для страхування або каталогу",
+    "ru": "Фотопаспорт предмета для страховки или каталога",
+    "en": "Photographic record of an item for insurance or a catalogue"
+   },
+   "unit": {
+    "uk": "предмет",
+    "ru": "предмет",
+    "en": "item"
+   },
+   "display": {
+    "uk": "до 800 €",
+    "ru": "до 800 €",
+    "en": "up to €800"
+   },
+   "display_uah": {
+    "uk": "≈ 38 300 грн",
+    "ru": "≈ 38 300 грн",
+    "en": "≈ UAH 38,300"
+   },
+   "example": null,
+   "price_source": [
+    {
+     "title": {
+      "uk": "Університет Генуї, тарифи лабораторії, 2024",
+      "ru": "Университет Генуи, тарифы лаборатории, 2024",
+      "en": "University of Genoa, laboratory tariff, 2024"
+     },
+     "url": "https://diraas.unige.it/sites/diraas.unige.it/files/2025-04/Tariffario.pdf"
+    }
+   ],
+   "calc": {
+    "uk": "4 зйомки (звичайне світло, бічне світло, макро, деталі) × 200 € = 800 €",
+    "ru": "4 съёмки (обычный свет, боковой свет, макро, детали) × 200 € = 800 €",
+    "en": "4 sets (normal light, raking light, macro, details) × €200 = €800"
+   },
+   "price_assumption": null
+  },
+  {
+   "id": 25,
+   "group": "museums",
+   "title": {
+    "uk": "Обстеження колекції або музейного фонду",
+    "ru": "Обследование коллекции или музейного фонда",
+    "en": "Condition survey of a collection"
+   },
+   "unit": {
+    "uk": "три робочі дні",
+    "ru": "три рабочих дня",
+    "en": "three working days"
+   },
+   "display": {
+    "uk": "до 3 840 €",
+    "ru": "до 3 840 €",
+    "en": "up to €3,840"
+   },
+   "display_uah": {
+    "uk": "≈ 184 000 грн",
+    "ru": "≈ 184 000 грн",
+    "en": "≈ UAH 184,000"
+   },
+   "example": {
+    "title": {
+     "uk": "Обстеження колекцій двох музеїв у Сумах, 2025",
+     "ru": "Обследование коллекций двух музеев в Сумах, 2025",
+     "en": "Survey of two museum collections in Sumy, 2025"
+    },
+    "url": "http://restorer.kiev.ua/?p=20492"
+   },
+   "price_source": [
+    {
+     "title": {
+      "uk": "Бюро експерта Райнера Штюве, Німеччина",
+      "ru": "Бюро эксперта Райнера Штюве, Германия",
+      "en": "Rainer Stüwe, art expert, Germany"
+     },
+     "url": "https://www.kunstexpertisen.de/honorar/"
+    }
+   ],
+   "calc": {
+    "uk": "3 дні × 1 280 € = 3 840 €",
+    "ru": "3 дня × 1 280 € = 3 840 €",
+    "en": "3 days × €1,280 = €3,840"
+   },
+   "price_assumption": {
+    "uk": "Кількість днів є припущенням, її уточнить реставратор.",
+    "ru": "Количество дней предположено, его уточнит реставратор.",
+    "en": "The number of days is an assumption; a restorer will confirm it."
+   }
+  },
+  {
+   "id": 26,
+   "group": "museums",
+   "title": {
+    "uk": "Аварійний виїзд після пожежі, затоплення або обстрілу",
+    "ru": "Аварийный выезд после пожара, затопления или обстрела",
+    "en": "Emergency visit after fire, flood or shelling"
+   },
+   "unit": {
+    "uk": "робочий день, дорога окремо",
+    "ru": "рабочий день, дорога отдельно",
+    "en": "working day, travel extra"
+   },
+   "display": {
+    "uk": "до 2 560 €",
+    "ru": "до 2 560 €",
+    "en": "up to €2,560"
+   },
+   "display_uah": {
+    "uk": "≈ 122 500 грн",
+    "ru": "≈ 122 500 грн",
+    "en": "≈ UAH 122,500"
+   },
+   "example": {
+    "title": {
+     "uk": "Половецькі кам'яні баби в Ізюмі після обстрілів, 2022",
+     "ru": "Половецкие каменные бабы в Изюме после обстрелов, 2022",
+     "en": "Cuman stone statues in Izium after shelling, 2022"
+    },
+    "url": "http://restorer.kiev.ua/?p=12565"
+   },
+   "price_source": [
+    {
+     "title": {
+      "uk": "Бюро експерта Райнера Штюве, Німеччина",
+      "ru": "Бюро эксперта Райнера Штюве, Германия",
+      "en": "Rainer Stüwe, art expert, Germany"
+     },
+     "url": "https://www.kunstexpertisen.de/honorar/"
+    }
+   ],
+   "calc": {
+    "uk": "2 фахівці × 1 280 € на день = 2 560 €",
+    "ru": "2 специалиста × 1 280 € в день = 2 560 €",
+    "en": "2 specialists × €1,280 a day = €2,560"
+   },
+   "price_assumption": {
+    "uk": "Кількість фахівців є припущенням, її уточнить реставратор.",
+    "ru": "Количество специалистов предположено, его уточнит реставратор.",
+    "en": "The number of specialists is an assumption; a restorer will confirm it."
+   }
+  },
+  {
+   "id": 27,
+   "group": "museums",
+   "title": {
+    "uk": "План порятунку та евакуації колекції",
+    "ru": "План спасения и эвакуации коллекции",
+    "en": "Rescue and evacuation plan for a collection"
+   },
+   "unit": {
+    "uk": "план",
+    "ru": "план",
+    "en": "plan"
+   },
+   "display": {
+    "uk": "до 5 120 €",
+    "ru": "до 5 120 €",
+    "en": "up to €5,120"
+   },
+   "display_uah": {
+    "uk": "≈ 245 500 грн",
+    "ru": "≈ 245 500 грн",
+    "en": "≈ UAH 245,500"
+   },
+   "example": null,
+   "price_source": [
+    {
+     "title": {
+      "uk": "Бюро експерта Райнера Штюве, Німеччина",
+      "ru": "Бюро эксперта Райнера Штюве, Германия",
+      "en": "Rainer Stüwe, art expert, Germany"
+     },
+     "url": "https://www.kunstexpertisen.de/honorar/"
+    }
+   ],
+   "calc": {
+    "uk": "4 дні × 1 280 € = 5 120 €",
+    "ru": "4 дня × 1 280 € = 5 120 €",
+    "en": "4 days × €1,280 = €5,120"
+   },
+   "price_assumption": {
+    "uk": "Кількість днів є припущенням, її уточнить реставратор.",
+    "ru": "Количество дней предположено, его уточнит реставратор.",
+    "en": "The number of days is an assumption; a restorer will confirm it."
+   }
+  },
+  {
+   "id": 28,
+   "group": "restoration",
+   "title": {
+    "uk": "Реставрація різьбленої позолоченої рами",
+    "ru": "Реставрация резной позолоченной рамы",
+    "en": "Restoration of a carved gilded frame"
+   },
+   "unit": {
+    "uk": "рама",
+    "ru": "рама",
+    "en": "frame"
+   },
+   "display": {
+    "uk": "до 5 550 €",
+    "ru": "до 5 550 €",
+    "en": "up to €5,550"
+   },
+   "display_uah": {
+    "uk": "≈ 266 000 грн",
+    "ru": "≈ 266 000 грн",
+    "en": "≈ UAH 266,000"
+   },
+   "example": null,
+   "price_source": [
+    {
+     "title": {
+      "uk": "Союз реставраторів Австрії (ÖRV), рекомендовані ставки, 2025",
+      "ru": "Союз реставраторов Австрии (ÖRV), рекомендованные ставки, 2025",
+      "en": "Austrian Association of Conservators (ÖRV), recommended rates, 2025"
+     },
+     "url": "https://www.orv.at/images/download/orv_honorempfehlungen_fassungaug2025.pdf"
+    },
+    {
+     "title": {
+      "uk": "Майстерня Lancelot Sheldrick, Велика Британія",
+      "ru": "Мастерская Lancelot Sheldrick, Великобритания",
+      "en": "Lancelot Sheldrick studio, UK"
+     },
+     "url": "https://www.lancelotsheldrick.co.uk/pricing/"
+    }
+   ],
+   "calc": {
+    "uk": "Години за верхньою межею британської майстерні. 30 год × 185 € = 5 550 €. Золото окремо",
+    "ru": "Часы по верхней границе британской мастерской. 30 ч × 185 € = 5 550 €. Золото отдельно",
+    "en": "Upper hours from the UK studio. 30 h × €185 = €5,550. Gold extra"
+   },
+   "price_assumption": null
+  },
+  {
+   "id": 29,
+   "group": "restoration",
+   "title": {
+    "uk": "Реставрація дерев'яної скульптури з розписом",
+    "ru": "Реставрация деревянной скульптуры с росписью",
+    "en": "Restoration of a painted wooden sculpture"
+   },
+   "unit": {
+    "uk": "скульптура",
+    "ru": "скульптура",
+    "en": "sculpture"
+   },
+   "display": {
+    "uk": "до 7 400 €",
+    "ru": "до 7 400 €",
+    "en": "up to €7,400"
+   },
+   "display_uah": {
+    "uk": "≈ 354 500 грн",
+    "ru": "≈ 354 500 грн",
+    "en": "≈ UAH 354,500"
+   },
+   "example": null,
+   "price_source": [
+    {
+     "title": {
+      "uk": "Союз реставраторів Австрії (ÖRV), рекомендовані ставки, 2025",
+      "ru": "Союз реставраторов Австрии (ÖRV), рекомендованные ставки, 2025",
+      "en": "Austrian Association of Conservators (ÖRV), recommended rates, 2025"
+     },
+     "url": "https://www.orv.at/images/download/orv_honorempfehlungen_fassungaug2025.pdf"
+    }
+   ],
+   "calc": {
+    "uk": "40 год × 185 € = 7 400 €",
+    "ru": "40 ч × 185 € = 7 400 €",
+    "en": "40 h × €185 = €7,400"
+   },
+   "price_assumption": {
+    "uk": "Кількість годин є припущенням, її уточнить реставратор.",
+    "ru": "Количество часов предположено, его уточнит реставратор.",
+    "en": "The number of hours is an assumption; a restorer will confirm it."
+   }
+  },
+  {
+   "id": 30,
+   "group": "restoration",
+   "title": {
+    "uk": "Зміцнення полотна та усунення розривів",
+    "ru": "Укрепление холста и устранение разрывов",
+    "en": "Canvas consolidation and tear repair"
+   },
+   "unit": {
+    "uk": "картина",
+    "ru": "картина",
+    "en": "painting"
+   },
+   "display": {
+    "uk": "до 2 220 €",
+    "ru": "до 2 220 €",
+    "en": "up to €2,220"
+   },
+   "display_uah": {
+    "uk": "≈ 106 500 грн",
+    "ru": "≈ 106 500 грн",
+    "en": "≈ UAH 106,500"
+   },
+   "example": null,
+   "price_source": [
+    {
+     "title": {
+      "uk": "Союз реставраторів Австрії (ÖRV), рекомендовані ставки, 2025",
+      "ru": "Союз реставраторов Австрии (ÖRV), рекомендованные ставки, 2025",
+      "en": "Austrian Association of Conservators (ÖRV), recommended rates, 2025"
+     },
+     "url": "https://www.orv.at/images/download/orv_honorempfehlungen_fassungaug2025.pdf"
+    }
+   ],
+   "calc": {
+    "uk": "12 год × 185 € = 2 220 €",
+    "ru": "12 ч × 185 € = 2 220 €",
+    "en": "12 h × €185 = €2,220"
+   },
+   "price_assumption": {
+    "uk": "Кількість годин є припущенням, її уточнить реставратор.",
+    "ru": "Количество часов предположено, его уточнит реставратор.",
+    "en": "The number of hours is an assumption; a restorer will confirm it."
+   }
+  },
+  {
+   "id": 31,
+   "group": "restoration",
+   "title": {
+    "uk": "Консервація колекції з 20 монет або нагород",
+    "ru": "Консервация коллекции из 20 монет или наград",
+    "en": "Conservation of a collection of 20 coins or medals"
+   },
+   "unit": {
+    "uk": "колекція",
+    "ru": "коллекция",
+    "en": "collection"
+   },
+   "display": {
+    "uk": "до 3 700 €",
+    "ru": "до 3 700 €",
+    "en": "up to €3,700"
+   },
+   "display_uah": {
+    "uk": "≈ 177 500 грн",
+    "ru": "≈ 177 500 грн",
+    "en": "≈ UAH 177,500"
+   },
+   "example": null,
+   "price_source": [
+    {
+     "title": {
+      "uk": "Союз реставраторів Австрії (ÖRV), рекомендовані ставки, 2025",
+      "ru": "Союз реставраторов Австрии (ÖRV), рекомендованные ставки, 2025",
+      "en": "Austrian Association of Conservators (ÖRV), recommended rates, 2025"
+     },
+     "url": "https://www.orv.at/images/download/orv_honorempfehlungen_fassungaug2025.pdf"
+    }
+   ],
+   "calc": {
+    "uk": "20 предметів × 1 год × 185 € = 3 700 €",
+    "ru": "20 предметов × 1 ч × 185 € = 3 700 €",
+    "en": "20 items × 1 h × €185 = €3,700"
+   },
+   "price_assumption": {
+    "uk": "Кількість годин є припущенням, її уточнить реставратор.",
+    "ru": "Количество часов предположено, его уточнит реставратор.",
+    "en": "The number of hours is an assumption; a restorer will confirm it."
+   }
+  },
+  {
+   "id": 32,
+   "group": "restoration",
+   "title": {
+    "uk": "Реставрація старовинної фотографії",
+    "ru": "Реставрация старинной фотографии",
+    "en": "Restoration of a historic photograph"
+   },
+   "unit": {
+    "uk": "фотографія",
+    "ru": "фотография",
+    "en": "photograph"
+   },
+   "display": {
+    "uk": "до 555 €",
+    "ru": "до 555 €",
+    "en": "up to €555"
+   },
+   "display_uah": {
+    "uk": "≈ 26 600 грн",
+    "ru": "≈ 26 600 грн",
+    "en": "≈ UAH 26,600"
+   },
+   "example": {
+    "title": {
+     "uk": "Фотодокументи з Кропивницького, відділ у Києві",
+     "ru": "Фотодокументы из Кропивницкого, отдел в Киеве",
+     "en": "Photographic documents from Kropyvnytskyi, Kyiv department"
+    },
+    "url": "http://restorer.kiev.ua/?page_id=48"
+   },
+   "price_source": [
+    {
+     "title": {
+      "uk": "Союз реставраторів Австрії (ÖRV), рекомендовані ставки, 2025",
+      "ru": "Союз реставраторов Австрии (ÖRV), рекомендованные ставки, 2025",
+      "en": "Austrian Association of Conservators (ÖRV), recommended rates, 2025"
+     },
+     "url": "https://www.orv.at/images/download/orv_honorempfehlungen_fassungaug2025.pdf"
+    }
+   ],
+   "calc": {
+    "uk": "3 год × 185 € = 555 €",
+    "ru": "3 ч × 185 € = 555 €",
+    "en": "3 h × €185 = €555"
+   },
+   "price_assumption": {
+    "uk": "Кількість годин є припущенням, її уточнить реставратор.",
+    "ru": "Количество часов предположено, его уточнит реставратор.",
+    "en": "The number of hours is an assumption; a restorer will confirm it."
+   }
+  },
+  {
+   "id": 33,
+   "group": "restoration",
+   "title": {
+    "uk": "Зміцнення кам'яної або гіпсової скульптури на місці",
+    "ru": "Укрепление каменной или гипсовой скульптуры на месте",
+    "en": "On-site consolidation of stone or plaster sculpture"
+   },
+   "unit": {
+    "uk": "скульптура, 4 робочі дні",
+    "ru": "скульптура, 4 рабочих дня",
+    "en": "sculpture, 4 working days"
+   },
+   "display": {
+    "uk": "до 5 120 €",
+    "ru": "до 5 120 €",
+    "en": "up to €5,120"
+   },
+   "display_uah": {
+    "uk": "≈ 245 500 грн",
+    "ru": "≈ 245 500 грн",
+    "en": "≈ UAH 245,500"
+   },
+   "example": {
+    "title": {
+     "uk": "Скульптура Григорія Сковороди після ракетного удару, 2022",
+     "ru": "Скульптура Григория Сковороды после ракетного удара, 2022",
+     "en": "Sculpture of Hryhorii Skovoroda after a missile strike, 2022"
+    },
+    "url": "http://restorer.kiev.ua/?p=12603"
+   },
+   "price_source": [
+    {
+     "title": {
+      "uk": "Бюро експерта Райнера Штюве, Німеччина",
+      "ru": "Бюро эксперта Райнера Штюве, Германия",
+      "en": "Rainer Stüwe, art expert, Germany"
+     },
+     "url": "https://www.kunstexpertisen.de/honorar/"
+    }
+   ],
+   "calc": {
+    "uk": "4 дні × 1 280 € = 5 120 €",
+    "ru": "4 дня × 1 280 € = 5 120 €",
+    "en": "4 days × €1,280 = €5,120"
+   },
+   "price_assumption": {
+    "uk": "Кількість днів є припущенням, її уточнить реставратор.",
+    "ru": "Количество дней предположено, его уточнит реставратор.",
+    "en": "The number of days is an assumption; a restorer will confirm it."
+   }
+  },
+  {
+   "id": 34,
+   "group": "museums",
+   "title": {
+    "uk": "Пакування предмета до перевезення",
+    "ru": "Упаковка предмета к перевозке",
+    "en": "Packing an item for transport"
+   },
+   "unit": {
+    "uk": "предмет",
+    "ru": "предмет",
+    "en": "item"
+   },
+   "display": {
+    "uk": "до 1 480 €",
+    "ru": "до 1 480 €",
+    "en": "up to €1,480"
+   },
+   "display_uah": {
+    "uk": "≈ 71 000 грн",
+    "ru": "≈ 71 000 грн",
+    "en": "≈ UAH 71,000"
+   },
+   "example": {
+    "title": {
+     "uk": "Пакування пошкоджених предметів у Сумах, 2025",
+     "ru": "Упаковка повреждённых предметов в Сумах, 2025",
+     "en": "Packing of damaged items in Sumy, 2025"
+    },
+    "url": "http://restorer.kiev.ua/?p=20492"
+   },
+   "price_source": [
+    {
+     "title": {
+      "uk": "Союз реставраторів Австрії (ÖRV), рекомендовані ставки, 2025",
+      "ru": "Союз реставраторов Австрии (ÖRV), рекомендованные ставки, 2025",
+      "en": "Austrian Association of Conservators (ÖRV), recommended rates, 2025"
+     },
+     "url": "https://www.orv.at/images/download/orv_honorempfehlungen_fassungaug2025.pdf"
+    }
+   ],
+   "calc": {
+    "uk": "8 год × 185 € = 1 480 €. Матеріали окремо",
+    "ru": "8 ч × 185 € = 1 480 €. Материалы отдельно",
+    "en": "8 h × €185 = €1,480. Materials extra"
+   },
+   "price_assumption": {
+    "uk": "Кількість годин є припущенням, її уточнить реставратор.",
+    "ru": "Количество часов предположено, его уточнит реставратор.",
+    "en": "The number of hours is an assumption; a restorer will confirm it."
+   }
+  },
+  {
+   "id": 35,
+   "group": "partners",
+   "title": {
+    "uk": "Екскурсія майстернею для групи до 25 осіб",
+    "ru": "Экскурсия по мастерской для группы до 25 человек",
+    "en": "Workshop tour for a group of up to 25"
+   },
+   "unit": {
+    "uk": "група",
+    "ru": "группа",
+    "en": "group"
+   },
+   "display": {
+    "uk": "до 210 €",
+    "ru": "до 210 €",
+    "en": "up to €210"
+   },
+   "display_uah": {
+    "uk": "≈ 10 100 грн",
+    "ru": "≈ 10 100 грн",
+    "en": "≈ UAH 10,100"
+   },
+   "example": {
+    "title": {
+     "uk": "Полтавські музейники в гостях у філії, 2020",
+     "ru": "Полтавские музейщики в гостях у филиала, 2020",
+     "en": "Poltava museum staff visiting the branch, 2020"
+    },
+    "url": "http://restorer.kiev.ua/?p=7394"
+   },
+   "price_source": [
+    {
+     "title": {
+      "uk": "Музей мистецтва та історії юдаїзму, Париж, тарифи для груп",
+      "ru": "Музей искусства и истории иудаизма, Париж, тарифы для групп",
+      "en": "Museum of Jewish Art and History, Paris, group rates"
+     },
+     "url": "https://www.mahj.org/fr/tarifs-des-visites-en-groupe"
+    }
+   ],
+   "calc": {
+    "uk": "150 € за екскурсію + 60 € за ранній час = 210 €",
+    "ru": "150 € за экскурсию + 60 € за раннее время = 210 €",
+    "en": "€150 for the tour + €60 for an early slot = €210"
+   },
+   "price_assumption": null
+  },
+  {
+   "id": 36,
+   "group": "training",
+   "title": {
+    "uk": "Заняття для дитячої групи до 15 осіб",
+    "ru": "Занятие для детской группы до 15 человек",
+    "en": "Workshop session for up to 15 children"
+   },
+   "unit": {
+    "uk": "група",
+    "ru": "группа",
+    "en": "group"
+   },
+   "display": {
+    "uk": "до 120 €",
+    "ru": "до 120 €",
+    "en": "up to €120"
+   },
+   "display_uah": {
+    "uk": "≈ 5 800 грн",
+    "ru": "≈ 5 800 грн",
+    "en": "≈ UAH 5,800"
+   },
+   "example": null,
+   "price_source": [
+    {
+     "title": {
+      "uk": "Музей мистецтва та історії юдаїзму, Париж, тарифи для груп",
+      "ru": "Музей искусства и истории иудаизма, Париж, тарифы для групп",
+      "en": "Museum of Jewish Art and History, Paris, group rates"
+     },
+     "url": "https://www.mahj.org/fr/tarifs-des-visites-en-groupe"
+    }
+   ],
+   "calc": {
+    "uk": "Готова ціна з тарифу: заняття для дитячої групи.",
+    "ru": "Готовая цена из тарифа: занятие для детской группы.",
+    "en": "Price taken directly from the tariff: session for a children’s group."
+   },
+   "price_assumption": null
+  },
+  {
+   "id": 37,
+   "group": "partners",
+   "title": {
+    "uk": "Онлайн-екскурсія реставраційною майстернею",
+    "ru": "Онлайн-экскурсия по реставрационной мастерской",
+    "en": "Online tour of the restoration workshop"
+   },
+   "unit": {
+    "uk": "група до 30 осіб",
+    "ru": "группа до 30 человек",
+    "en": "group of up to 30"
+   },
+   "display": {
+    "uk": "до 160 €",
+    "ru": "до 160 €",
+    "en": "up to €160"
+   },
+   "display_uah": {
+    "uk": "≈ 7 700 грн",
+    "ru": "≈ 7 700 грн",
+    "en": "≈ UAH 7,700"
+   },
+   "example": null,
+   "price_source": [
+    {
+     "title": {
+      "uk": "Музей мистецтва та історії юдаїзму, Париж, тарифи для груп",
+      "ru": "Музей искусства и истории иудаизма, Париж, тарифы для групп",
+      "en": "Museum of Jewish Art and History, Paris, group rates"
+     },
+     "url": "https://www.mahj.org/fr/tarifs-des-visites-en-groupe"
+    }
+   ],
+   "calc": {
+    "uk": "Готова ціна з тарифу: онлайн-екскурсія для групи.",
+    "ru": "Готовая цена из тарифа: онлайн-экскурсия для группы.",
+    "en": "Price taken directly from the tariff: online group tour."
+   },
+   "price_assumption": null
+  },
+  {
+   "id": 38,
+   "group": "training",
+   "title": {
+    "uk": "Триденний курс для музейних працівників",
+    "ru": "Трёхдневный курс для музейных работников",
+    "en": "Three-day course for museum staff"
+   },
+   "unit": {
+    "uk": "учасник",
+    "ru": "участник",
+    "en": "participant"
+   },
+   "display": {
+    "uk": "до 1 200 €",
+    "ru": "до 1 200 €",
+    "en": "up to €1,200"
+   },
+   "display_uah": {
+    "uk": "≈ 57 500 грн",
+    "ru": "≈ 57 500 грн",
+    "en": "≈ UAH 57,500"
+   },
+   "example": null,
+   "price_source": [
+    {
+     "title": {
+      "uk": "Національний інститут спадщини, Франція, курси 2027",
+      "ru": "Национальный институт наследия, Франция, курсы 2027",
+      "en": "Institut national du patrimoine, France, 2027 courses"
+     },
+     "url": "https://www.inp.fr/formation-continue"
+    }
+   ],
+   "calc": {
+    "uk": "Готова ціна з тарифу: верхня межа для курсу на 3 дні (780–1 200 €).",
+    "ru": "Готовая цена из тарифа: верхняя граница для курса на 3 дня (780–1 200 €).",
+    "en": "Price taken directly from the tariff: top of the range for a 3-day course (€780–1,200)."
+   },
+   "price_assumption": null
+  },
+  {
+   "id": 39,
+   "group": "partners",
+   "title": {
+    "uk": "Пересувна виставка «До і після реставрації»",
+    "ru": "Передвижная выставка «До и после реставрации»",
+    "en": "Travelling exhibition “Before and After Restoration”"
+   },
+   "unit": {
+    "uk": "тиждень із ведучим",
+    "ru": "неделя с ведущим",
+    "en": "week with a guide"
+   },
+   "display": {
+    "uk": "до 3 233 €",
+    "ru": "до 3 233 €",
+    "en": "up to €3,233"
+   },
+   "display_uah": {
+    "uk": "≈ 155 000 грн",
+    "ru": "≈ 155 000 грн",
+    "en": "≈ UAH 155,000"
+   },
+   "example": {
+    "title": {
+     "uk": "Виставка «Відроджені скарби Балаклійщини», 2018–2019",
+     "ru": "Выставка «Возрождённые сокровища Балаклейщины», 2018–2019",
+     "en": "Exhibition “Revived Treasures of the Balakliia Region”, 2018–2019"
+    },
+    "url": "http://restorer.kiev.ua/?p=5409"
+   },
+   "price_source": [
+    {
+     "title": {
+      "uk": "FRMJC Centre, Франція, тариф 2026",
+      "ru": "FRMJC Centre, Франция, тариф 2026",
+      "en": "FRMJC Centre, France, 2026 tariff"
+     },
+     "url": "https://frmjccentre.org/sts/tarifs/location-des-expositions-itinerantes-animees-par-un-mediateur-scientifique/"
+    }
+   ],
+   "calc": {
+    "uk": "Готова ціна з тарифу: тиждень оренди з ведучим. Аналог, виставка наукова.",
+    "ru": "Готовая цена из тарифа: неделя аренды с ведущим. Аналог, выставка научная.",
+    "en": "Price taken directly from the tariff: one week’s hire with a guide. A comparable case: a science exhibition."
+   },
+   "price_assumption": null
+  },
+  {
+   "id": 40,
+   "group": "partners",
+   "title": {
+    "uk": "Зображення для великого рекламного плаката",
+    "ru": "Изображение для большого рекламного плаката",
+    "en": "Image use on a large advertising poster"
+   },
+   "unit": {
+    "uk": "одне зображення",
+    "ru": "одно изображение",
+    "en": "one image"
+   },
+   "display": {
+    "uk": "до 500 €",
+    "ru": "до 500 €",
+    "en": "up to €500"
+   },
+   "display_uah": {
+    "uk": "≈ 24 000 грн",
+    "ru": "≈ 24 000 грн",
+    "en": "≈ UAH 24,000"
+   },
+   "example": null,
+   "price_source": [
+    {
+     "title": {
+      "uk": "Німецький національний музей, Нюрнберг, тарифи",
+      "ru": "Германский национальный музей, Нюрнберг, тарифы",
+      "en": "Germanisches Nationalmuseum, Nuremberg, tariff"
+     },
+     "url": "https://www.gnm.de/fileadmin/redakteure/Museum/pdf/GNM_Gebuehren__Archiv_Bibliothek_Fotostelle.pdf"
+    }
+   ],
+   "calc": {
+    "uk": "Готова ціна з тарифу: кольорове зображення для великого плаката.",
+    "ru": "Готовая цена из тарифа: цветное изображение для крупного плаката.",
+    "en": "Price taken directly from the tariff: colour image for a large poster."
+   },
+   "price_assumption": null
+  }
+ ]
+}

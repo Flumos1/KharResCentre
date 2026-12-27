@@ -1,0 +1,514 @@
+{
+ "checked": "2026-12-27",
+ "status": "draft: mock-up text, to be checked by the Centre and its lawyer",
+ "tab": {
+  "uk": "Правова інформація",
+  "ru": "Правовая информация",
+  "en": "Legal information"
+ },
+ "draft_label": {
+  "uk": "Макет. Тексти й документи ще не затверджені Центром.",
+  "ru": "Макет. Тексты и документы ещё не утверждены Центром.",
+  "en": "Mock-up. Texts and documents have not yet been approved by the Centre."
+ },
+ "sections": [
+  {
+   "id": "services",
+   "title": {
+    "uk": "Чому ми можемо надавати платні послуги",
+    "ru": "Почему мы можем оказывать платные услуги",
+    "en": "Why we may provide paid services"
+   },
+   "text": {
+    "uk": "Державні заклади культури можуть надавати платні послуги за переліком, який затвердив Кабінет Міністрів України. До нього входять консультації, дослідження та атрибуція, реставрація, оцифрування, навчання, екскурсії та зйомка.",
+    "ru": "Государственные учреждения культуры могут оказывать платные услуги по перечню, который утвердил Кабинет Министров Украины. В него входят консультации, исследования и атрибуция, реставрация, оцифровка, обучение, экскурсии и съёмка.",
+    "en": "State cultural institutions may provide paid services from a list approved by the Cabinet of Ministers of Ukraine. It covers consultations, research and attribution, restoration, digitisation, training, tours and filming."
+   },
+   "links": [
+    "https://zakon.rada.gov.ua/laws/show/2778-17",
+    "https://zakon.rada.gov.ua/laws/show/1271-2011-%D0%BF"
+   ]
+  },
+  {
+   "id": "contract",
+   "title": {
+    "uk": "З ким укладається договір",
+    "ru": "С кем заключается договор",
+    "en": "Who you sign a contract with"
+   },
+   "text": {
+    "uk": "Стороною договору є Національний науково-дослідний реставраційний центр України, код 02224347. Харківська філія не є окремою юридичною особою і підписує договори лише за довіреністю Центру.",
+    "ru": "Стороной договора является Национальный научно-исследовательский реставрационный центр Украины, код 02224347. Харьковский филиал не является отдельным юридическим лицом и подписывает договоры только по доверенности Центра.",
+    "en": "The contracting party is the National Research Restoration Centre of Ukraine, code 02224347. The Kharkiv branch is not a separate legal entity and signs contracts only under a power of attorney from the Centre."
+   },
+   "links": []
+  },
+  {
+   "id": "price",
+   "title": {
+    "uk": "Як визначається ціна",
+    "ru": "Как определяется цена",
+    "en": "How the price is set"
+   },
+   "text": {
+    "uk": "Ціну розраховують за витратами на конкретну послугу після огляду предмета. Оплата здійснюється в гривні. Суми в євро на сайті наведені для порівняння з європейським ринком і не є прейскурантом.",
+    "ru": "Цену рассчитывают по затратам на конкретную услугу после осмотра предмета. Оплата производится в гривне. Суммы в евро на сайте приведены для сравнения с европейским рынком и не являются прейскурантом.",
+    "en": "The price is calculated from the cost of the specific service after the item is examined. Payment is in hryvnia. Euro amounts on this site are for comparison with the European market and are not a price list."
+   },
+   "links": [
+    "https://zakon.rada.gov.ua/laws/show/z1590-15"
+   ]
+  },
+  {
+   "id": "order",
+   "title": {
+    "uk": "Як замовити послугу",
+    "ru": "Как заказать услугу",
+    "en": "How to order a service"
+   },
+   "steps": {
+    "uk": [
+     "Надішліть письмову заяву та фото предмета.",
+     "Покажіть предмет реставратору.",
+     "Отримайте перелік робіт і розрахунок вартості.",
+     "Підпишіть договір і акт передачі предмета.",
+     "Після робіт отримайте предмет, акт і опис виконаного."
+    ],
+    "ru": [
+     "Пришлите письменное заявление и фото предмета.",
+     "Покажите предмет реставратору.",
+     "Получите перечень работ и расчёт стоимости.",
+     "Подпишите договор и акт передачи предмета.",
+     "После работ получите предмет, акт и описание сделанного."
+    ],
+    "en": [
+     "Send a written request and photos of the item.",
+     "Show the item to a restorer.",
+     "Receive a list of works and a cost estimate.",
+     "Sign the contract and the handover record.",
+     "When the work is done, receive the item, the completion record and a description of the work."
+    ]
+   },
+   "links": [
+    "https://zakon.rada.gov.ua/laws/show/z1590-15"
+   ]
+  },
+  {
+   "id": "monuments",
+   "title": {
+    "uk": "Роботи на пам'ятках",
+    "ru": "Работы на памятниках",
+    "en": "Work on listed monuments"
+   },
+   "text": {
+    "uk": "Реставрація нерухомих пам'яток можлива лише з письмовим дозволом органу охорони культурної спадщини та за погодженою з ним документацією.",
+    "ru": "Реставрация недвижимых памятников возможна только с письменным разрешением органа охраны культурного наследия и по согласованной с ним документации.",
+    "en": "Immovable monuments may be restored only with written permission from the heritage protection authority and under documentation agreed with it."
+   },
+   "links": [
+    "https://zakon.rada.gov.ua/laws/show/1805-14"
+   ]
+  },
+  {
+   "id": "info",
+   "title": {
+    "uk": "Публічна інформація",
+    "ru": "Публичная информация",
+    "en": "Public information"
+   },
+   "text": {
+    "uk": "Тут будуть установчі документи, перелік послуг, звіти та порядок подання запиту на інформацію.",
+    "ru": "Здесь будут учредительные документы, перечень услуг, отчёты и порядок подачи запроса на информацию.",
+    "en": "Founding documents, the list of services, reports and the procedure for requesting information will be published here."
+   },
+   "links": [
+    "https://zakon.rada.gov.ua/laws/show/2939-17"
+   ]
+  }
+ ],
+ "placeholder": {
+  "uk": "Документ буде додано",
+  "ru": "Документ будет добавлен",
+  "en": "Document to be added"
+ },
+ "document_groups": [
+  {
+   "id": "about",
+   "title": {
+    "uk": "Про установу",
+    "ru": "Об учреждении",
+    "en": "About the institution"
+   }
+  },
+  {
+   "id": "services",
+   "title": {
+    "uk": "Послуги та ціни",
+    "ru": "Услуги и цены",
+    "en": "Services and prices"
+   }
+  },
+  {
+   "id": "forms",
+   "title": {
+    "uk": "Бланки для замовника",
+    "ru": "Бланки для заказчика",
+    "en": "Client forms"
+   }
+  },
+  {
+   "id": "reports",
+   "title": {
+    "uk": "Звіти та відкритість",
+    "ru": "Отчёты и открытость",
+    "en": "Reports and transparency"
+   }
+  },
+  {
+   "id": "site",
+   "title": {
+    "uk": "Правила сайту",
+    "ru": "Правила сайта",
+    "en": "Website policies"
+   }
+  }
+ ],
+ "documents": [
+  {
+   "id": 1,
+   "group": "about",
+   "title": {
+    "uk": "Статут Центру",
+    "ru": "Устав Центра",
+    "en": "Charter of the Centre"
+   },
+   "status": "placeholder",
+   "file": null,
+   "date": null,
+   "number": null,
+   "url": null
+  },
+  {
+   "id": 2,
+   "group": "about",
+   "title": {
+    "uk": "Положення про Харківську філію",
+    "ru": "Положение о Харьковском филиале",
+    "en": "Regulations of the Kharkiv branch"
+   },
+   "status": "placeholder",
+   "file": null,
+   "date": null,
+   "number": null,
+   "url": null
+  },
+  {
+   "id": 3,
+   "group": "about",
+   "title": {
+    "uk": "Витяг з Єдиного державного реєстру",
+    "ru": "Выписка из Единого государственного реестра",
+    "en": "Extract from the Unified State Register"
+   },
+   "status": "placeholder",
+   "file": null,
+   "date": null,
+   "number": null,
+   "url": null
+  },
+  {
+   "id": 4,
+   "group": "about",
+   "title": {
+    "uk": "Наказ про призначення керівника філії",
+    "ru": "Приказ о назначении руководителя филиала",
+    "en": "Order appointing the head of the branch"
+   },
+   "status": "placeholder",
+   "file": null,
+   "date": null,
+   "number": null,
+   "url": null
+  },
+  {
+   "id": 5,
+   "group": "about",
+   "title": {
+    "uk": "Довіреність на підписання договорів",
+    "ru": "Доверенность на подписание договоров",
+    "en": "Power of attorney to sign contracts"
+   },
+   "status": "placeholder",
+   "file": null,
+   "date": null,
+   "number": null,
+   "url": null
+  },
+  {
+   "id": 6,
+   "group": "about",
+   "title": {
+    "uk": "Структура та правила роботи",
+    "ru": "Структура и правила работы",
+    "en": "Structure and working rules"
+   },
+   "status": "placeholder",
+   "file": null,
+   "date": null,
+   "number": null,
+   "url": null
+  },
+  {
+   "id": 7,
+   "group": "about",
+   "title": {
+    "uk": "Кваліфікаційні документи реставраторів",
+    "ru": "Квалификационные документы реставраторов",
+    "en": "Restorers’ qualification documents"
+   },
+   "status": "placeholder",
+   "file": null,
+   "date": null,
+   "number": null,
+   "url": null
+  },
+  {
+   "id": 8,
+   "group": "services",
+   "title": {
+    "uk": "Перелік платних послуг, затверджений Центром",
+    "ru": "Перечень платных услуг, утверждённый Центром",
+    "en": "List of paid services approved by the Centre"
+   },
+   "status": "placeholder",
+   "file": null,
+   "date": null,
+   "number": null,
+   "url": null
+  },
+  {
+   "id": 9,
+   "group": "services",
+   "title": {
+    "uk": "Затверджений прейскурант у гривні",
+    "ru": "Утверждённый прейскурант в гривне",
+    "en": "Approved price list in hryvnia"
+   },
+   "status": "placeholder",
+   "file": null,
+   "date": null,
+   "number": null,
+   "url": null
+  },
+  {
+   "id": 10,
+   "group": "services",
+   "title": {
+    "uk": "Умови надання послуг та оплати",
+    "ru": "Условия оказания услуг и оплаты",
+    "en": "Terms of service and payment"
+   },
+   "status": "placeholder",
+   "file": null,
+   "date": null,
+   "number": null,
+   "url": null
+  },
+  {
+   "id": 11,
+   "group": "services",
+   "title": {
+    "uk": "Документ про право проводити державну експертизу",
+    "ru": "Документ о праве проводить государственную экспертизу",
+    "en": "Document confirming the right to conduct state expertise"
+   },
+   "status": "placeholder",
+   "file": null,
+   "date": null,
+   "number": null,
+   "url": null
+  },
+  {
+   "id": 12,
+   "group": "forms",
+   "title": {
+    "uk": "Заява на послугу",
+    "ru": "Заявление на услугу",
+    "en": "Service request form"
+   },
+   "status": "placeholder",
+   "file": null,
+   "date": null,
+   "number": null,
+   "url": null
+  },
+  {
+   "id": 13,
+   "group": "forms",
+   "title": {
+    "uk": "Зразок договору на реставрацію",
+    "ru": "Образец договора на реставрацию",
+    "en": "Sample restoration contract"
+   },
+   "status": "placeholder",
+   "file": null,
+   "date": null,
+   "number": null,
+   "url": null
+  },
+  {
+   "id": 14,
+   "group": "forms",
+   "title": {
+    "uk": "Акт приймання-передачі предмета",
+    "ru": "Акт приёма-передачи предмета",
+    "en": "Item handover record"
+   },
+   "status": "placeholder",
+   "file": null,
+   "date": null,
+   "number": null,
+   "url": null
+  },
+  {
+   "id": 15,
+   "group": "forms",
+   "title": {
+    "uk": "Акт виконаних робіт",
+    "ru": "Акт выполненных работ",
+    "en": "Completion record"
+   },
+   "status": "placeholder",
+   "file": null,
+   "date": null,
+   "number": null,
+   "url": null
+  },
+  {
+   "id": 16,
+   "group": "forms",
+   "title": {
+    "uk": "Згода на фотозйомку та публікацію предмета",
+    "ru": "Согласие на фотосъёмку и публикацию предмета",
+    "en": "Consent to photograph and publish the item"
+   },
+   "status": "placeholder",
+   "file": null,
+   "date": null,
+   "number": null,
+   "url": null
+  },
+  {
+   "id": 17,
+   "group": "reports",
+   "title": {
+    "uk": "Річні звіти",
+    "ru": "Годовые отчёты",
+    "en": "Annual reports"
+   },
+   "status": "placeholder",
+   "file": null,
+   "date": null,
+   "number": null,
+   "url": null
+  },
+  {
+   "id": 18,
+   "group": "reports",
+   "title": {
+    "uk": "Бюджет і використання коштів",
+    "ru": "Бюджет и использование средств",
+    "en": "Budget and use of funds"
+   },
+   "status": "placeholder",
+   "file": null,
+   "date": null,
+   "number": null,
+   "url": null
+  },
+  {
+   "id": 19,
+   "group": "reports",
+   "title": {
+    "uk": "Плани закупівель",
+    "ru": "Планы закупок",
+    "en": "Procurement plans"
+   },
+   "status": "link",
+   "file": null,
+   "date": null,
+   "number": null,
+   "url": "http://restorer.kiev.ua/?page_id=2269"
+  },
+  {
+   "id": 20,
+   "group": "reports",
+   "title": {
+    "uk": "Порядок запиту на публічну інформацію",
+    "ru": "Порядок запроса на публичную информацию",
+    "en": "How to request public information"
+   },
+   "status": "placeholder",
+   "file": null,
+   "date": null,
+   "number": null,
+   "url": null
+  },
+  {
+   "id": 21,
+   "group": "reports",
+   "title": {
+    "uk": "Умови благодійної допомоги та зразок договору",
+    "ru": "Условия благотворительной помощи и образец договора",
+    "en": "Donation terms and sample agreement"
+   },
+   "status": "placeholder",
+   "file": null,
+   "date": null,
+   "number": null,
+   "url": null
+  },
+  {
+   "id": 22,
+   "group": "site",
+   "title": {
+    "uk": "Політика конфіденційності",
+    "ru": "Политика конфиденциальности",
+    "en": "Privacy policy"
+   },
+   "status": "placeholder",
+   "file": null,
+   "date": null,
+   "number": null,
+   "url": null
+  },
+  {
+   "id": 23,
+   "group": "site",
+   "title": {
+    "uk": "Авторські права на фото та тексти",
+    "ru": "Авторские права на фото и тексты",
+    "en": "Copyright in photos and texts"
+   },
+   "status": "placeholder",
+   "file": null,
+   "date": null,
+   "number": null,
+   "url": null
+  },
+  {
+   "id": 24,
+   "group": "forms",
+   "title": {
+    "uk": "Анкета стажиста",
+    "ru": "Анкета стажёра",
+    "en": "Intern application form"
+   },
+   "status": "link",
+   "file": null,
+   "url": "http://restorer.kiev.ua/?p=1883",
+   "date": "2025-09-08",
+   "number": null
+  }
+ ]
+}
