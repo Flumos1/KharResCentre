@@ -9,6 +9,7 @@ PAGES=[("index",("Головна","Главная","Home")),("about",("Про ф
 ("gallery",("Фотогалерея","Фотогалерея","Photo gallery")),("services",("Послуги і ціни","Услуги и цены","Services and prices")),("partners",("Співпраця","Сотрудничество","Partnerships")),("legal",("Правова інформація","Правовая информация","Legal information")),("contacts",("Контакти","Контакты","Contacts"))]
 MAIN=["team","works","news","services","gallery","contacts"]
 U=dict(
+ mo_off=("Зупинити рух","Остановить движение","Stop motion"),mo_on=("Увімкнути рух","Включить движение","Turn motion on"),
  menu=("Усі розділи","Все разделы","All sections"),skip=("До змісту","К содержанию","Skip to content"),
  demo=("Макет, не офіційний сайт. Тексти, ціни й фото ще не погоджені з філією.","Макет, не официальный сайт. Тексты, цены и фото ещё не согласованы с филиалом.","Mock-up, not an official site. Texts, prices and photos have not yet been approved by the branch."),
  before=("до","до","before"),after=("після","после","after"),slide=("Пересуньте шкалу, щоб порівняти до і після","Передвиньте шкалу, чтобы сравнить до и после","Drag the scale to compare before and after"),
@@ -40,6 +41,14 @@ HOME=dict(
  newsh=("Новини","Новости","News"),arth=("Поради власникам","Советы владельцам","Advice for owners"),
  galh=("561 фотографія з майстерень і експедицій","561 фотография из мастерских и экспедиций","561 photographs from studios and missions"),galb=("Відкрити фотогалерею","Открыть фотогалерею","Open the photo gallery"),
 )
+LIVE=dict(h=("Живі картини","Живые картины","Living pictures"),p=("Тут реставрація відбувається на ваших очах. Проведіть по картинах курсором або пальцем.","Здесь реставрация происходит на ваших глазах. Проведите по картинам курсором или пальцем.","Here restoration happens before your eyes. Move your cursor or finger over the pictures."),
+ cnt=("з 52 уламків на місці","из 52 осколков на месте","of 52 fragments in place"),
+ it=dict(shards=(("52 уламки стають фігурою","52 осколка становятся фигурой","52 fragments become a figure"),("Порцеляновий «Мегрел». Лінії зламу на екрані умовні.","Фарфоровый «Мегрел». Линии разлома на экране условные.","The porcelain Megrelian. The fracture lines on screen are illustrative.")),
+ land=(("Ранок знову світлішає","Утро снова светлеет","Morning brightens again"),("Пастель Олексія Красовського до і після.","Пастель Алексея Красовского до и после.","A pastel by Oleksii Krasovskyi, before and after.")),
+ angel=(("Ангел виходить із темряви","Ангел выходит из темноты","The angel steps out of the dark"),("«Товій з ангелом», копія з Тіціана.","«Товий с ангелом», копия с Тициана.","Tobias and the Angel, a copy after Titian.")),
+ gold=(("Золото під ліхтариком","Золото под фонариком","Gold under a torch"),("Так реставратор шукає подряпини на окладі 1707 року.","Так реставратор ищет царапины на окладе 1707 года.","This is how a restorer looks for scratches on the 1707 cover.")),
+ chain=(("Ланцюг знову рухається","Цепь снова двигается","The chain moves again"),("Прикраса III–IV століть, зібрана із семи частин.","Украшение III–IV веков, собранное из семи частей.","A 3rd–4th century ornament put together from seven parts."))),
+ night=("Харків, Чернишевська, 14. Світло в майстернях горить","Харьков, Чернышевская, 14. Свет в мастерских горит","14 Chernyshevska St, Kharkiv. The lights in the studios are on"))
 MATS=[("paper","ba/gospel-after",("Книги й документи","Книги и документы","Books and documents")),("painting","ba/zalizniak-after",("Живопис та ікони","Живопись и иконы","Paintings and icons")),("textile","ba/veil-after",("Тканина й мереживо","Ткань и кружево","Textiles and lace")),("ceramics","ba/biscuit-after",("Порцеляна і скло","Фарфор и стекло","Porcelain and glass")),("metal","ba/chain-detail-after",("Метал","Металл","Metal")),("wood","photo/7504-005",("Меблі й дерево","Мебель и дерево","Furniture and wood"))]
 ABOUT=dict(
  lead=("Філія почалася 1984 року з маленької орендованої кімнати. Сьогодні вона працює в садибі початку ХІХ століття і дбає про музеї всього сходу України.","Филиал начался в 1984 году с маленькой арендованной комнаты. Сегодня он работает в усадьбе начала XIX века и заботится о музеях всего востока Украины.","The branch began in 1984 in a small rented room. Today it works in an early 19th-century mansion and looks after museums across eastern Ukraine."),

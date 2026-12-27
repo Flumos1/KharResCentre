@@ -13,11 +13,6 @@
   $(".ba").forEach(b => {
     const i = b.querySelector("input"), set = v => b.style.setProperty("--p", v + "%");
     i.addEventListener("input", () => set(i.value)); set(i.value);
-    if (b.classList.contains("ba-hero") && !matchMedia("(prefers-reduced-motion:reduce)").matches) {
-      let t0, stop = false; i.addEventListener("pointerdown", () => stop = true, { once: true }); i.addEventListener("keydown", () => stop = true, { once: true });
-      const f = t => { if (stop) return; t0 ??= t; const k = Math.min((t - t0) / 2200, 1), e = 1 - (1 - k) ** 3, v = 88 - 38 * e; set(v); i.value = v; if (k < 1) requestAnimationFrame(f); };
-      requestAnimationFrame(f);
-    }
   });
   // фільтри
   const apply = (n, v) => {

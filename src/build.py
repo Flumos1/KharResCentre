@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Збирає статичний сайт у корінь репозиторію: українською в /, російською в /ru/, англійською в /en/.
 Запуск: python3 src/build.py  (потрібен лише Python 3, segno для QR-коду необов'язковий)"""
-import json, html, sys, re
+import json, html, random, sys
 from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "src"))
@@ -15,6 +15,8 @@ CS = json.load(open(ROOT/"data/cases.json")); LG = json.load(open(ROOT/"data/leg
 LANGS = ["uk", "ru", "en"]; SITE = "https://flumos1.github.io/KharResCentre/"
 WK = {w["id"]: w for w in WORKS}; SK = {s["id"]: s for s in STAFF}
 E = lambda s: html.escape(str(s), quote=True)
+
+CLOCK = '<svg class="clock" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46" fill="#fff" stroke="#1d1718" stroke-width="5"/>' + "".join(f'<path d="M50 {9 if i % 3 else 8}v{6 if i % 3 else 11}" stroke="#1d1718" stroke-width="{2 if i % 3 else 4}" transform="rotate({i * 30} 50 50)"/>' for i in range(12)) + '<path class="hh" d="M50 56V29" stroke="#1d1718" stroke-width="6" stroke-linecap="round"/><path class="hm" d="M50 60V16" stroke="#c8375a" stroke-width="4" stroke-linecap="round"/><circle cx="50" cy="50" r="5" fill="#d9a93a"/></svg>'
 
 class Page:
     def __init__(s, lang, file):
@@ -38,7 +40,7 @@ class Page:
         if p["slider"]:
             w, h = p["a"]
             return (f'<div class="ba{" ba-hero" if hero else ""}" style="--w:{w};--h:{h}">' + s.img(f"ba/{k}-after", f"{title}, {U['after'][s.i]}", lazy=lz) + s.img(f"ba/{k}-before", f"{title}, {U['before'][s.i]}", "b", lazy=lz)
-                + f'<span class="tag tb" aria-hidden="true">{b}</span><span class="tag ta" aria-hidden="true">{a}</span><span class="scale" aria-hidden="true"></span><input type="range" min="0" max="100" value="50" aria-label="{s.t(U["slide"])}: {E(title)}"></div>')
+                + f'<span class="tag tb" aria-hidden="true">{b}</span><span class="tag ta" aria-hidden="true">{a}</span><span class="scale" aria-hidden="true"></span>' + (CLOCK if hero else "") + f'<input type="range" min="0" max="100" value="50" aria-label="{s.t(U["slide"])}: {E(title)}"></div>')
         return '<div class="two">' + "".join(f'<span>{s.img(f"ba/{k}-{x}", title + ", " + U[x][s.i])}<span class="tag" aria-hidden="true">{l}</span></span>' for x, l in (("before", b), ("after", a))) + "</div>"
 
 def ext(u, label): return f'<a href="{E(u)}" rel="noopener">{label}</a>'
@@ -46,6 +48,16 @@ def date(d, i):
     y, m, dd = d.split("-")
     M = [("січня лютого березня квітня травня червня липня серпня вересня жовтня листопада грудня"), ("января февраля марта апреля мая июня июля августа сентября октября ноября декабря"), ("January February March April May June July August September October November December")][i].split()
     return f'<time datetime="{d}">{int(dd)} {M[int(m)-1]} {y}</time>'
+
+def fl(p, *n): return "".join(f'<span class="fl f-{c}" aria-hidden="true"><img src="{p.root}assets/live/flower{k}.webp" alt="" loading="lazy"></span>' for c, k in zip("abc", n))
+
+def lives(p):
+    t = p.t; r = p.root; I = LIVE["it"]
+    def f(k, src, extra="", tall=""):
+        return f'<figure class="lv{tall}"><div class="lv-{k}"><img class="fb" src="{r}assets/{src}.webp" alt="" loading="lazy">{extra}</div><figcaption><b>{t(I[k][0])}</b>{t(I[k][1])}</figcaption></figure>'
+    return f'''<section class="lives"><div class="wrap"><h2>{t(LIVE["h"])}</h2><p class="lead">{t(LIVE["p"])}</p><div class="lgrid">{f("shards", "live/megrel", f'<p class="cnt" aria-hidden="true"><b>52</b>{t(LIVE["cnt"])}</p>', " tall")}{f("land", "ba/krasovskyi-after")}{f("angel", "ba/tobias-after")}{f("gold", "photo/17618-003")}{f("chain", "live/chain")}</div></div></section>'''
+
+def facade(p): return f'<div class="facade">{p.img("img/facade-night", ADDR[p.i])}<p class="fc"><a href="contacts.html">{p.t(LIVE["night"])}</a></p></div>'
 
 def shell(p, title, desc, body, cls=""):
     t = p.t; r = p.root; cur = p.file.split("/")[-1].replace(".html", "")
@@ -55,6 +67,7 @@ def shell(p, title, desc, body, cls=""):
     langs = "".join(f'<a href="{r}{"" if l == "uk" else l + "/"}{cur}.html" hreflang="{l}" lang="{l}"{" aria-current=true" if l == p.lang else ""}>{n}</a>' for l, n in zip(LANGS, ("Укр", "Рус", "Eng")))
     alt = "".join(f'<link rel="alternate" hreflang="{l}" href="{SITE}{"" if l == "uk" else l + "/"}{cur}.html">' for l in LANGS)
     themes = "".join(f'<button type="button" data-t="{k}" aria-pressed="false">{t(U[k])}</button>' for k in ("light", "dark", "contrast"))
+    mo = f'<button type="button" class="mo" data-on="{t(U["mo_on"])}" data-off="{t(U["mo_off"])}">{t(U["mo_off"])}</button>'
     ft = t(title); ft = ft if cur == "index" else f"{ft} | {t(SHORT)}"
     return f'''<!DOCTYPE html>
 <html lang="{p.lang}">
@@ -74,13 +87,13 @@ def shell(p, title, desc, body, cls=""):
 </head>
 <body class="{cls}">
 <a class="skip" href="#main">{t(U["skip"])}</a>
-<div class="demo"><p>{t(U["demo"])}</p><div class="langs">{langs}</div><div class="themes">{themes}</div></div>
+<div class="demo"><p>{t(U["demo"])}</p><div class="langs">{langs}</div><div class="themes">{themes.replace(t(U["contrast"]), t(("Контрастна", "Контрастная", "Contrast")))}{mo}</div></div>
 <header class="top">
 <a class="brand" href="index.html"><img src="{r}assets/img/emblem.webp" alt="" width="172" height="172"><span>{t(SHORT)}</span></a>
 <nav class="main" aria-label="{t(names["index"])}">{"".join(link(k, names[k]) for k in MAIN)}</nav>
 <details class="all"><summary>{t(U["menu"])}</summary><div class="sheet">
 <nav aria-label="{t(U["menu"])}">{"".join(link(k, n) for k, n in PAGES)}</nav>
-<div class="set"><p>{t(U["theme"])}</p><div class="themes">{themes}</div><p>{t(U["lang"])}</p><div class="langs">{langs}</div></div>
+<div class="set"><p>{t(U["theme"])}</p><div class="themes">{themes}{mo}</div><p>{t(U["lang"])}</p><div class="langs">{langs}</div></div>
 </div></details>
 </header>
 <main id="main">
@@ -92,10 +105,11 @@ def shell(p, title, desc, body, cls=""):
 <div><div class="themes">{themes}</div><div class="langs">{langs}</div><p class="sm">{t(TXT["foot"])}</p><p class="sm">{t(U["demo"])}</p></div></div>
 </footer>
 <script src="{r}assets/app.js" defer></script>
+<script src="{r}assets/live.js" defer></script>
 </body>
 </html>'''
 
-def head(p, title, lead): return f'<div class="wrap ph"><h1>{p.t(title)}</h1><p class="lead">{p.t(lead)}</p></div>'
+def head(p, title, lead): return f'<div class="wrap ph">{fl(p, *random.Random(p.file).choice([(1, 3, 5), (1, 2, 4), (1, 4, 3)]))}<h1>{p.t(title)}</h1><p class="lead">{p.t(lead)}</p></div>'
 def srcs(p, L): return f'<p class="src">{p.t(U["sources"])}: ' + ", ".join(ext(u, E(n)) for n, u in L) + "</p>"
 
 def work(p, w, h="h3"):
@@ -114,19 +128,25 @@ def artcard(p, a):
 def filt(p, items, name):
     return f'<div class="filt" role="group" data-filter="{name}"><button type="button" data-v="" aria-pressed="true">{p.t(U["allg"])}</button>' + "".join(f'<button type="button" data-v="{k}" aria-pressed="false">{p.t(n)}</button>' for k, n in items) + "</div>"
 
+MQ1 = ["fb1-20", "12565-003", "fb1-01", "7493-003", "fb1-26", "17618-005", "fb2-36", "7394-002", "fb1-25", "20562-004", "fb1-12", "16847-020"]
+MQ2 = ["fb1-16", "7345-004", "fb1-38", "fb1-06", "19249-005", "12565-001", "fb1-33", "7493-006", "23708-003", "fb1-19", "3160-018", "fb1-27"]
+def mq(p, L): x = "".join(p.img(k) for k in L); return f"<div>{x}{x}</div>"
+
 def index(p):
     t = p.t; H = HOME
     face = [s for s in STAFF if s["portrait"]]
     return f'''<section class="hero">{p.ba("carpet", H["cap"][p.i], True)}
 <div class="wrap hg"><h1>{t(H["h1"])}</h1><div><p class="lead">{t(H["lead"])}</p><p class="btns"><a class="btn" href="services.html">{t(H["b1"])}</a><a class="btn ghost" href="partners.html">{t(H["b2"])}</a></p><p class="sm">{t(H["cap"])}</p></div></div></section>
-<section class="wrap sec"><h2>{t(H["workh"])}</h2><div class="trio">{"".join(work(p, WK[k]) for k in ("tobias", "zalizniak", "lady"))}</div><p><a class="more" href="works.html">{t(U["see"])}</a></p></section>
+<section class="wrap sec">{fl(p, 2, 3, 5)}<h2>{t(H["workh"])}</h2><div class="trio">{"".join(work(p, WK[k]) for k in ("tobias", "zalizniak", "lady"))}</div><p><a class="more" href="works.html">{t(U["see"])}</a></p></section>
+{lives(p)}
 <section class="band dark"><div class="split"><div class="pic">{p.img("fb1-07", H["resh"][p.i], full=True)}</div><div class="tx"><h2>{t(H["resh"])}</h2><p class="lead">{t(H["resp"])}</p><p><a class="btn" href="rescue.html">{t(H["resb"])}</a></p></div></div></section>
-<section class="wrap sec"><h2>{t(H["mat"])}</h2><div class="mats">{"".join(f'<a href="works.html#g-{k}" class="mat">{p.img(im, n[p.i])}<span>{t(n)}</span></a>' for k, im, n in MATS)}</div></section>
+<section class="wrap sec">{fl(p, 5, 4)}<h2>{t(H["mat"])}</h2><div class="mats">{"".join(f'<a href="works.html#g-{k}" class="mat">{p.img(im, n[p.i])}<span>{t(n)}</span></a>' for k, im, n in MATS)}</div></section>
 <section class="band tint"><div class="wrap sec teamt"><div><h2>{t(H["teamh"])}</h2><p class="lead">{t(H["teamp"])}</p><p><a class="btn" href="team.html">{t(H["teamb"])}</a></p></div><ul class="faces">{"".join(f'<li><a href="team.html#{s["id"]}"><img src="{p.root}assets/img/p-{s["portrait"]}.webp" alt="" width="112" height="112" loading="lazy"><span>{t(s["name"])}</span></a></li>' for s in face)}</ul></div></section>
 <section class="wrap sec servt"><div><h2>{t(H["servh"])}</h2><p class="lead">{t(H["servp"])}</p><p><a class="btn" href="services.html">{t(H["servb"])}</a></p></div><ul class="plist">{"".join(f'<li><a href="services.html#c{c["id"]}">{t(c["title"])}</a><b>{t(c["display"])}</b></li>' for c in CS["cases"] if c["id"] in (1, 8, 11, 14, 19, 39))}</ul></section>
-<section class="wrap sec"><h2>{t(H["newsh"])}</h2><div class="n3">{"".join(newsitem(p, n) for n in FRESH if n["pic"])[:99999]}</div><p><a class="more" href="news.html">{t(U["all_news"])}</a></p></section>
-<section class="wrap sec"><h2>{t(H["arth"])}</h2><div class="arts">{"".join(artcard(p, a) for a in ARTICLES)}</div></section>
-<section class="sec"><h2 class="wrap">{t(H["galh"])}</h2><a class="mosaic" href="gallery.html" aria-label="{t(H["galb"])}">{"".join(p.img(k) for k in ("fb1-20", "12565-003", "fb1-01", "7493-003", "fb1-26", "17618-005", "fb2-36", "7394-002", "fb1-25", "20562-004"))}</a><p class="wrap"><a class="btn" href="gallery.html">{t(H["galb"])}</a></p></section>'''
+<section class="wrap sec">{fl(p, 4, 2, 3)}<h2>{t(H["newsh"])}</h2><div class="n3">{"".join(newsitem(p, n) for n in FRESH if n["pic"])[:99999]}</div><p><a class="more" href="news.html">{t(U["all_news"])}</a></p></section>
+<section class="wrap sec">{fl(p, 3, 5, 2)}<h2>{t(H["arth"])}</h2><div class="arts">{"".join(artcard(p, a) for a in ARTICLES)}</div></section>
+<section class="sec"><h2 class="wrap">{t(H["galh"])}</h2><a class="mq" href="gallery.html" aria-label="{t(H["galb"])}">{mq(p, MQ1)}{mq(p, MQ2)}</a><p class="wrap"><a class="btn" href="gallery.html">{t(H["galb"])}</a></p></section>
+{facade(p)}'''
 
 def about(p):
     t = p.t; A = ABOUT
@@ -151,7 +171,7 @@ def works(p):
 def rescue(p):
     t = p.t; o = ""
     for d, h, x, pics, u, al in RESCUE["ev"]:
-        o += f'<section class="ev wrap"><div class="tx"><p class="when">{t(d)}</p><h2>{t(h)}</h2><p>{t(x)}</p><p class="src">{ext(u, t(U["source"]))}. <a href="gallery.html#a-{al}">{t(U["photos"])}</a></p></div><div class="ph4">{"".join(p.img(k, h[p.i], full=(n == 0)) for n, k in enumerate(pics))}</div></section>'
+        o += f'<section class="ev wrap"><div class="tx"><p class="when">{t(d)}</p><h2>{t(h)}</h2><p>{t(x)}</p><p class="src">{ext(u, t(U["source"]))}. <a href="gallery.html#a-{al}">{t(U["photos"])}</a></p></div><div class="ph4"><span class="kb">{p.img(pics[0], h[p.i], full=True)}</span>{"".join(p.img(k, h[p.i]) for k in pics[1:])}</div></section>'
     return head(p, dict(PAGES)["rescue"], RESCUE["lead"]) + o + f'<section class="wrap sec"><h2>{t(RESCUE["thanksh"])}</h2><p class="lead">{t(RESCUE["thanks"])}</p><p><a class="btn" href="partners.html">{t(HOME["b2"])}</a></p></section>'
 
 def science(p):
@@ -224,7 +244,7 @@ def contacts(p):
     t = p.t; m = "https://www.openstreetmap.org/?mlat=49.99812&amp;mlon=36.23729#map=18/49.99812/36.23729"
     return head(p, dict(PAGES)["contacts"], TXT["contacts"]) + f'''<div class="wrap cts"><div class="vcard"><img src="{p.root}assets/img/emblem.webp" alt="" width="172" height="172"><div><p class="fn">{t(ORG)}</p><p>{t(TXT["head"])}: <a href="team.html#omelnyk">{t(STAFF[0]["name"])}</a></p><p class="tel"><a href="tel:+380577156057">(057) 715-60-57</a></p><p><a href="mailto:hf.restorer@gmail.com">hf.restorer@gmail.com</a></p><p>{t(ADDR)}</p></div><img class="qr" src="{p.root}assets/img/qr.svg" alt="{t(TXT["qr"])}" width="116" height="116"><i class="strip" aria-hidden="true"></i></div>
 <div><p class="btns"><a class="btn" href="{p.root}assets/kharkiv-restoration.vcf" download>{t(TXT["vcf"])}</a><a class="btn ghost" href="{m}" rel="noopener">{t(TXT["map"])}</a></p><p>{t(HOURS)}</p><p>{ext(FB, "Facebook")}<br>{ext("http://restorer.kiev.ua/?page_id=256", "restorer.kiev.ua")}</p><p><b>{t(TXT["hq"])}</b><br>{t(TXT["hqa"])}<br><a href="tel:+380442345121">(044) 234-51-21</a>, <a href="mailto:restorer@i.ua">restorer@i.ua</a></p></div></div>
-<div class="facade">{p.img("img/facade-night", ADDR[p.i])}</div>'''
+{facade(p)}'''
 
 FN = dict(index=index, about=about, team=team, works=works, rescue=rescue, science=science, news=news, articles=articles, gallery=gallery, services=services, partners=partners, legal=legal, contacts=contacts)
 def main():
