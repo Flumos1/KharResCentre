@@ -85,13 +85,13 @@ gl_FragColor=vec4(c,1.);}`;
     const cv = D.createElement("canvas"), c = cv.getContext("2d"), n = el.querySelector("b"); cv.className = "glc"; cv.setAttribute("aria-hidden", "true"); el.prepend(cv); el.classList.add("live");
     const r = i => { const x = Math.sin(i * 91.7 + 3) * 43758.5; return x - Math.floor(x); };
     const N = F.map((f, i) => ({ c: f[0] === undefined ? 0 : [f[0], f[1]], q: f.slice(2), a: r(i) * 6.28, d: .55 + r(i + 60) * .75, s: (r(i + 120) - .5) * 9, o: 1 - f[1] / im.height }));
-    let W, HH, k; const size = () => { const R = Math.min(devicePixelRatio || 1, 1.5); W = cv.width = el.clientWidth * R; HH = cv.height = el.clientHeight * R; k = Math.min(HH * .93 / im.height, W * .9 / im.width); draw(7); };
+    let W, HH, k; const size = () => { const R = Math.min(devicePixelRatio || 1, 1.5); W = cv.width = el.clientWidth * R; HH = cv.height = el.clientHeight * R; k = Math.min(HH * .9 / im.height, W * .9 / im.width); draw(7); };
     const draw = t => {
-      if (!W) return; const T = 11.5, u = t % T; c.clearRect(0, 0, W, HH); let ok = 0; const ox = W / 2 - im.width * k / 2, oy = 0;
+      if (!W) return; const T = 11.5, u = t % T; c.clearRect(0, 0, W, HH); let ok = 0; const ox = W / 2 - im.width * k / 2, oy = HH * .035;
       for (const f of N) {
         let e; if (u < 8.6) { e = out(clamp((u - .8 - f.o * 2.4) / 1.5)); } else e = 1 - out(clamp((u - 8.6) / 1.6)) ;
         if (e > .985) ok++; const z = 1 - e, dx = Math.cos(f.a + t * .15 * z) * W * .52 * f.d * z, dy = Math.sin(f.a) * HH * .42 * f.d * z + z * z * HH * .12 + Math.sin(t * 1.4 + f.a) * 10 * z, sh = u > 8.1 && u < 8.6 ? (Math.random() - .5) * 7 : 0;
-        const tx = W / 2 + (f.c[0] * k + ox - W / 2) * (1 - z * .3) + dx + sh, ty = f.c[1] * k * (1 - z) + (HH * .5) * z + dy;
+        const tx = W / 2 + (f.c[0] * k + ox - W / 2) * (1 - z * .3) + dx + sh, ty = (f.c[1] * k + oy) * (1 - z) + (HH * .5) * z + dy;
         c.save(); c.translate(tx, ty); c.rotate(f.s * z); c.scale(k * (1 - .15 * z), k * (1 - .15 * z)); c.beginPath(); f.q.forEach(([x, y], i) => i ? c.lineTo(x - f.c[0], y - f.c[1]) : c.moveTo(x - f.c[0], y - f.c[1])); c.closePath(); c.clip(); c.drawImage(im, -f.c[0], -f.c[1]);
         const gl_ = u > 4.7 && u < 5.8 ? Math.max(0, 1 - Math.abs((1 - f.o) - (u - 4.7) / 1.1) * 6) : 0; if (gl_ || (e > .9 && e < 1)) { c.globalCompositeOperation = "source-atop"; }
         c.restore();
@@ -99,7 +99,7 @@ gl_FragColor=vec4(c,1.);}`;
       if (u > 4.6 && u < 6.2) { const y = (u - 4.6) / 1.6 * HH * 1.3; c.save(); c.globalCompositeOperation = "source-atop"; const g = c.createLinearGradient(0, y - HH * .22, W * .3, y); g.addColorStop(0, "#fff0"); g.addColorStop(.5, "#ffe9a8b0"); g.addColorStop(1, "#fff0"); c.fillStyle = g; c.fillRect(0, 0, W, HH); c.restore(); }
       n.textContent = ok;
     };
-    new ResizeObserver(size).observe(el); size(); let t0; job(el, t => { t0 ??= t; draw(t - t0); }); D.addEventListener("krc-still", () => draw(5)); if (still) draw(5);
+    new ResizeObserver(size).observe(el); size(); let t0; job(el, t => { t0 ??= t; draw(t - t0); }); D.addEventListener("krc-still", () => draw(7)); if (still) draw(7);
   });
 
   /* ---------- рух на сторінці ---------- */
