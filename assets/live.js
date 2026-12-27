@@ -87,7 +87,7 @@ gl_FragColor=vec4(c,1.);}`;
     const N = F.map((f, i) => ({ c: f[0] === undefined ? 0 : [f[0], f[1]], q: f.slice(2), a: r(i) * 6.28, d: .55 + r(i + 60) * .75, s: (r(i + 120) - .5) * 9, o: 1 - f[1] / im.height }));
     let W, HH, k; const size = () => { const R = Math.min(devicePixelRatio || 1, 1.5); W = cv.width = el.clientWidth * R; HH = cv.height = el.clientHeight * R; k = Math.min(HH * .9 / im.height, W * .9 / im.width); draw(7); };
     const draw = t => {
-      if (!W) return; const T = 11.5, u = t % T; c.clearRect(0, 0, W, HH); let ok = 0; const ox = W / 2 - im.width * k / 2, oy = HH * .035;
+      if (!W) return; const T = 11.5, u = t % T; c.clearRect(0, 0, W, HH); let ok = 0; const ox = W / 2 - im.width * k / 2, oy = 0;
       for (const f of N) {
         let e; if (u < 8.6) { e = out(clamp((u - .8 - f.o * 2.4) / 1.5)); } else e = 1 - out(clamp((u - 8.6) / 1.6)) ;
         if (e > .985) ok++; const z = 1 - e, dx = Math.cos(f.a + t * .15 * z) * W * .52 * f.d * z, dy = Math.sin(f.a) * HH * .42 * f.d * z + z * z * HH * .12 + Math.sin(t * 1.4 + f.a) * 10 * z, sh = u > 8.1 && u < 8.6 ? (Math.random() - .5) * 7 : 0;
